@@ -11,4 +11,5 @@
 ### Wednesday
 * Present workflow (BO)
 * Discuss workflow  and any other issues
-
+* _lunch_
+* Next steps
