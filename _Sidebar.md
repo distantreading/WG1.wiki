@@ -7,7 +7,7 @@
 * _break_
 * Discuss selection criteria 
 * _**lunch**_
-* Present encoding method (LB)
+* Present [encoding method](encoding_0) (LB)
 * _break_
 * Discuss encoding method
 ### Wednesday
