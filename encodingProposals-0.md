@@ -1,4 +1,4 @@
-# Proposed Encoding Method for the ELTeC
+# Proposed Encoding Guidelines for the ELTeC
 
 A discussion document setting out the full proposal is available [here](https://distantreading.github.io/encoding_proposal.html) 
 
