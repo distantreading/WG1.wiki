@@ -10,5 +10,5 @@
 * Discuss encoding method
 ### Wednesday
 * Present workflow (BO)
-* Discuss workflow  
+* Discuss workflow  and any other issues
 
