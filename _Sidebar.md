@@ -1,9 +1,14 @@
-Monday afternoon
+### Monday afternoon
 * Start with documentation process and discussion
-Tuesday
+### Tuesday
 * Present selection criteria (CO)
+* _break_
 * Discuss selection criteria 
+* _lunch_
 * Present encoding method (LB)
+* _break_
 * Discuss encoding method
-* Present workflow criteria (BO)
-* Discuss workflow criteria 
+### Wednesday
+* Present workflow (BO)
+* Discuss workflow  
+
