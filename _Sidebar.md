@@ -6,12 +6,12 @@
 * Present selection criteria (CO)
 * _break_
 * Discuss selection criteria 
-* _lunch_
+* _**lunch**_
 * Present encoding method (LB)
 * _break_
 * Discuss encoding method
 ### Wednesday
 * Present workflow (BO)
 * Discuss workflow  and any other issues
-* _lunch_
+* _**lunch**_
 * Next steps
