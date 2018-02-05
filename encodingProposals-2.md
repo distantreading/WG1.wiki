@@ -4,8 +4,9 @@
 * many existing methods and tools
 * simple entry point; scalable with the project
 ### What is this XML thing anyway ?
-* Labelled bracketting
-* Validatable structures
+* (pretty much) the language of the web
+* labelled bracketting
+* validatable structures
 ### It looks like this: 
 ~~~~
 <text><body><div n="1"><head>A heading</head>
