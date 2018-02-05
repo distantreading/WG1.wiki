@@ -12,3 +12,5 @@ We summarize the proposals as follows:
 1. By using an XML based format, we can ensure that
 * ELTeC texts can be readily converted to other formats using simple widely-available technologiea
 * ELTeC texts can be easily enriched with additional more sophisticated annotations 
+
+### **[&#x1F802;](encodingProposals-2)**
