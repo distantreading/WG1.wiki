@@ -9,8 +9,12 @@
 * validatable structures
 ### It looks like this: 
 ~~~~
-<text><body><div n="1"><head>A heading</head>
-    <p>First paragraph of text</p>
+<text><body>
+<div n="1">
+ <head>A heading</head>
+ <p>First paragraph of text</p>
  <p>Second paragraph of text</p>
 </div></body></text>
 ~~~~
+
+### **[&#x1F804;](encodingProposals-1)**          **[&#x1F806;](encodingProposals-3)**
