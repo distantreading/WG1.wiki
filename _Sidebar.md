@@ -7,7 +7,7 @@
 * _break_
 * Discuss selection criteria 
 * _**lunch**_
-* Present [encoding proposals](./encodingProposals-0) (LB)
+* Present [encoding proposals](./encoding_slides.html) (LB)
 * _break_
 * Discuss encoding method
 ### Wednesday
