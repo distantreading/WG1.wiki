@@ -4,7 +4,7 @@ Texts can be in any digital textual format (not images)
 
 Please enter a two-character language code as well as the link.
 
-* PO  [Polish novel from Jan](https://pl.wikisource.org/wiki/Ogniem_i_mieczem/ca%C5%82o%C5%9B%C4%87)
+* PL   [Polish novel from Jan](https://pl.wikisource.org/wiki/Ogniem_i_mieczem/ca%C5%82o%C5%9B%C4%87)
 
 
 
