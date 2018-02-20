@@ -1,4 +1,4 @@
-## This page contains links to texts proposed for inclusion in the [ELTeC Sampler](http://github.com/distantreading/WG1/Sampler)
+## This page contains links to texts proposed for inclusion in the [ELTeC Sampler](https://github.com/distantreading/WG1/tree/master/Sampler)
 
 Texts can be in any digital textual format (not images)
 
