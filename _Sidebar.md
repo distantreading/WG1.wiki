@@ -1,5 +1,5 @@
 ## What's here
 
-[[Example-Texts]] Add yours here!
+[[Call-for-Contributions]] What texts can you contribute?
 
-[[Call-for-Contribution]] What texts can you contribute?
+[[Example-Texts]] Add an example here!
