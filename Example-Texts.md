@@ -4,6 +4,7 @@ Texts can be in any digital textual format (not images)
 
 Please enter a two-character language code as well as the link.
 
+* CS [Czech novel from Michal](https://web2.mlp.cz/koweb/00/04/32/54/51/vdavky_nanynky_kulichovy_i.epub)
 * DE [German novel from Berenike](http://www.deutschestextarchiv.de/book/show/lasswitz_planeten01_1897)
 * ES [Spanish novel from Christof / encoded by José Calvo Tello](https://github.com/cligs/textbox/blob/master/spanish/novela-espanola/tei/ne0164.xml)
 * FR [French novel from Christof](https://github.com/cligs/textbox/blob/master/french/roman19/tei/rd0634.xml)
