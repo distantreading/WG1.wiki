@@ -15,7 +15,7 @@ This is a list of links to some less obvious sources of digital texts in Western
 ## Italian
 [35 titles from 19th c. Italian Women Writers](http://artflsrv02.uchicago.edu/cgi-bin/efts/textdbs/iww/documentidx.pl?auth_authorname=&auth_birthyear=&auth_deathyear=&auth_century=Novecento+&auth_region=&auth_class=&auth_maritalstatus=&auth_maternalstatus=&auth_religion=&auth_education=&auth_occupation=&ftext_display_title=&ftext_date=&ftext_genre=novel&ftext_composition=Prose&ftext_dialect=&ftext_dedicatee=&ftext_prizes=&ftext_code=&sortorder=auth_authorname)
 
-##Romanian
+## Romanian
 [Biblior.net - biblioteca româneasca](http://biblior.net/)
 
 ## Swedish
