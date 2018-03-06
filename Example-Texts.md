@@ -9,6 +9,7 @@ Please enter a two-character language code as well as the link.
 * DU [Dutch novel from Lou](http://www.dbnl.org/tekst/huyg004bart01_01/ebook/huyg004bart01_01.epub) : EPUB
 * ES [Spanish novel from Christof / encoded by José Calvo Tello](https://github.com/cligs/textbox/blob/master/spanish/novela-espanola/tei/ne0164.xml) : TEI-TB
 * FR [French novel from Christof](https://github.com/cligs/textbox/blob/master/french/roman19/tei/rd0634.xml) : TEI-TB
+* HR [Croatian novel from Neven](http://mojoblak.srce.hr/public.php?service=files&t=072068f55696cdb675607a4042d451c7) : EPUB
 * IT [Italian novel from Christof, encoded with Katrin Betz](https://github.com/cligs/textbox/blob/master/italian/romanzi/tei/li0644.xml) : TEI-TB
 * LV [Latvian novel from Eva](http://www.korpuss.lv/klasika/Senie/ZeibJ/ZeibJ02.htm) : HTML
 * PL [Polish novel from Jan](https://pl.wikisource.org/wiki/Ogniem_i_mieczem/ca%C5%82o%C5%9B%C4%87) : HTML
