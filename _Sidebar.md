@@ -4,4 +4,6 @@
 
 [[Example-Texts]] Add an example here!
 
+[[textFeatures]] Draft table of textual features and their encodings
+
 [[Online-Text-Collections]] Some links to less well known collections
