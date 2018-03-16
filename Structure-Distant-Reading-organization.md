@@ -1,4 +1,4 @@
-In our _distantreading_ organization, we can have several repositories. _WG1 _and _distantreading.github.io_
+In our _distantreading_ organization, we can have several repositories. _WG1_ and _distantreading.github.io_
 are two repositories. 
 
 A **repository** is usually used to organize a single project. Repositories can contain folders and files, images, and data sets. How we would like to organize these repositories is up tu us. We would like to use a repository for each language collection for ELTeC (e.g. the test-repository _GermanTextCollection_ ). In each repository, we can upload texts for ELTeC.  
