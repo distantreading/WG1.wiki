@@ -11,7 +11,7 @@ any associated text content is suppressed; *unmarked* means that the text concer
 its surroundings.
 
 | Textual Feature |Level 0 Encoding  | Level 1 Encoding | Level 2 Encoding
-|--|--|--|
+|--|--|--|--|
 | Title page |Omitted  | <div type="titlePage"&gt; within &lt;front>| omitted|
 | Table of contents |Omitted  | &lt;gap>| omitted|
 | Page break | <pb/&gt; [1] | <pb/&gt; |omitted|
