@@ -1,5 +1,5 @@
 
-!media/logo.jpg!
+[](media/logo.jpg)
 
 # This is the Wiki for WG1 of CA12604
 
