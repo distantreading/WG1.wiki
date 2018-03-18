@@ -10,6 +10,8 @@ In this table, *omitted* means the textual feature is entirely missing from the 
 any associated text content is suppressed; *unmarked* means that the text concerned is retained but no markup distinguishes it from
 its surroundings.
 
+We assume that every novel will have a TEI Header and a &lt;text> element. The structure of the TEI Header, and probably also its content, is the same for each level, and we don't therefore include it in this table.
+
 | Textual Feature |Level 0 Encoding  | Level 1 Encoding | Level 2 Encoding
 |--|--|--|--|
 | Title page |Omitted  | <div type="titlePage"&gt; within &lt;front>| omitted|
@@ -31,6 +33,7 @@ its surroundings.
 |editorial correction|unmarked|&lt;corr>|?|
 |codeswitching or other distinct phrase|unmarked|&lt;foreign>, &lt;title>, &lt;emph>|?|
 |tokenization|none|none|&lt;w>[5]|
+|structural break|ignored|&lt;milestone/>|ignored|
 
 
 
