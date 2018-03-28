@@ -1,6 +1,6 @@
 tba
 Defining
-* Releases for each language collection, for ElTeC 
+* Releases for each language collection, for ELTeC 
 * Version control
 * ... 
 
