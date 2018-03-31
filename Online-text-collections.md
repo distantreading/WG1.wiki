@@ -9,6 +9,9 @@ This is a list of links to some less obvious sources of digital texts in Western
 ## Finnish
 [Suomalaisen Kirjallisuuden Seura/Finnish Literature Society ](http://neba.finlit.fi/kirjasto/digi/index.php?pagename=teokset-kaikki&set=-1)
 
+## French
+[Le catalogue nos livres](http://noslivres.net) "recense les livres électroniques du domaine public francophone, disponibles gratuitement et qui ont un minimum de qualité."
+
 ## Galician
 [Biblioteca Virtual Galega](http://bvg.udc.es/index.jsph) Galician texts
 
