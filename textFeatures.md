@@ -5,6 +5,8 @@ at each of the three levels of ELTeC encoding. Or, to look at it another way, it
 annotations you can expect to be provided by an encoded text at each such level. It is a discussion
 document so feel free to add your comments/corrections/preferences.
 
+**CAUTION : this table is not up to date and will be replaced shortly! [LB 2018-04-19]**
+
 In this table, *omitted* means the textual feature is entirely missing from the encoded version;
 &lt;gap> means that the presence of the feature is marked  by an empty &lt;gap> element but 
 any associated text content is suppressed; *unmarked* means that the text concerned is retained but no markup distinguishes it from
