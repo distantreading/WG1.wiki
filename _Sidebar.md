@@ -9,4 +9,5 @@
 [[ELTeC-List-of-Candidates]] Draft talbe for novel candidates
 
 [[Online-Text-Collections]] Some links to less well known collections
+
 [[Versioning-Guidelines-for-ELTeC]] Draft for defining our versioning guidelines. Please feel free to add ideas and discussion notes
