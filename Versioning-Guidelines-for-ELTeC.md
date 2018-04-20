@@ -1,4 +1,4 @@
-Versioning Guidelines for ELTEC – Draft 
+Versioning Guidelines for ELTEC – First Draft / open for discussion! 
 
 ### ELTEC
 * ELTEC is defined as a kind of super corpus containing sub-corpora for each language collection.
