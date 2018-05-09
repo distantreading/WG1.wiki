@@ -15,21 +15,21 @@ At every level, every novel is represented by a &lt;TEI> element, containing a &
 and a &lt;text> element. 
 The structure of the TEI Header is the same for each level, 
 and is presented 
-[https://github.com/distantreading/WG1/wiki/teiHeaders](elsewhere).
+[elsewhere](https://github.com/distantreading/WG1/wiki/teiHeaders)
 
 
 The following features are encoded in the same way in every ELTeC text, using the elements indicated:
 
  Textual Feature |Encoding  | Notes
 |--|--|--|
-|Page break|	pb/| @n supplies printed page number; @facs supplies URI of image|
+|Page break|	&lt;pb/>| @n supplies printed page number; @facs supplies URI of image|
 |Authorial preface, foreword, appendix, etc|&lt;div type="liminal"> within &lt;front> or &lt;back> as appropriate||	
 |Non-authorial preface etc.| omitted||
 |volume, chapter etc.|	&lt;div> nested as necessary within &lt;body>|	@type may be chapter, vol, or group (for anything else);@n may indicate original numbering|
 |Heading or title|	&lt;head> at start of &lt;div>; &lt;trailer> at end||
 |Running title/page footer 	|omitted|	Page number should be included in pb/@n|
-|Prose paragraph or list item|	p	|Discard any formatting information|
-|Verse line|l|	Use only for verse lines in display blocks|
+|Prose paragraph or list item|	&lt;p>	|Discard any formatting information|
+|Verse line|&lt;l>|	Use only for verse lines in display blocks|
 
 
 The following textual features are treated differently by ELTeC texts of differing levels: 
@@ -42,8 +42,8 @@ The following textual features are treated differently by ELTeC texts of differi
 |Authorial footnote|omitted	|&lt;note> and &lt;ref> |transcribe note text within a &lt;note> within &lt;div type="notes"> inside &lt;back>; mark point of attachment with &lt;ref> in text;	use @target of &lt;ref> to point to &lt;note> (see example)|
 |Font change|&lt;hi> (no attributes)	|If possible, replace &lt;hi> with &lt;foreign>, &lt;title>, or&lt;emph> as appropriate	|may also use @rend attribute with values ul ro sc it (tbc)| 
 |Graphic	|omitted	|&lt;gap type="graphic">	|use @desc to describe the content of the graphic|
-|Quotation or display block|	&lt;p> (or series of &lt;l>)	|&lt;quote> containing one or more &lt;p> or &lt;l>|	?|
-|Editorial correction|	unmarked|&lt;corr>|Use wherever encoded text differs from printed original.|
+|Quotation, display block, epigraph etc.|	&lt;p> (or series of &lt;l>)	|&lt;quote> containing one or more &lt;p> or &lt;l>|	?|
+|Editorial correction|	unmarked|&lt;corr>|use wherever encoded text differs from printed original.|
 
 Current versions of the ELTeC schema in RELAX NG (compact syntax) are available from the following
 addresses:
@@ -57,5 +57,6 @@ start of the document:
 ```
 <?xml-model href="https://distantreading.github.io/Schema/eltec-1.rnc" type="application/relax-ng-compact-syntax"?>
 ```
-For information about the TEI ODD from which the schemas are derived, see https://distantreading.github.io/encoding_proposal.html
+For full information about the TEI ODD from which the schemas are derived, see
+https://distantreading.github.io/encoding_scheme.html
 
