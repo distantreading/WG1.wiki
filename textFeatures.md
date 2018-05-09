@@ -21,7 +21,7 @@ The following features are encoded in the same way in every ELTeC text, using th
  Textual Feature |Encoding  | Notes
 |--|--|--|
 |Page break|	pb/| @n supplies printed page number; @facs supplies URI of image|
-|Authorial preface, foreword, appendix, etc|	div type="liminal" within front or back as appropriate||	
+|Authorial preface, foreword, appendix, etc|&lt;div type="liminal"> within &lt;front> or &lt;back> as appropriate||	
 |Non-authorial preface etc.| omitted||
 |volume, chapter etc.|	&lt;div> nested as necessary within &lt;body>|	@type may be chapter, vol, or group (for anything else);@n may indicate original numbering|
 |Heading or title|	&lt;head> at start of &lt;div>; &lt;trailer> at end||
@@ -42,4 +42,17 @@ The following textual features are treated differently by ELTeC texts of differi
 |Graphic	|omitted	|&lt;gap type="graphic">	|use @desc to describe the content of the graphic|
 |Quotation or display block|	&lt;p> (or series of &lt;l>)	|&lt;quote> containing one or more &lt;p> or &lt;l>|	?|
 |Editorial correction|	unmarked|&lt;corr>|Use wherever encoded text differs from printed original.|
+
+Current versions of the ELTeC schema in RELAX NG (compact syntax) are available from the following
+addresses:
+
+- https://distantreading.github.io/Schema/eltec-0.rnc (level 0)
+- https://distantreading.github.io/Schema/eltec-1.rnc (level 1)
+
+To check whether a text is valid against an ELTeC schema in oXygen, insert a PI like the following at the
+start of the document:
+
+```
+<?xml-model href="https://distantreading.github.io/Schema/eltec-1.rnc" type="application/relax-ng-compact-syntax"?>
+```
 
