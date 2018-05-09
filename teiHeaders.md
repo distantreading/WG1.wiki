@@ -1,5 +1,3 @@
-# The ELTeC TEI Header
-
 Every ELTeC text includes a TEI Header supplying metadata to describe it. There is also a TEI Header
 for the whole collection, which has additional information common to all the texts. This page
 lists the header components which should be supplied for every text, indicating briefly specific
@@ -79,6 +77,15 @@ ELTeC on " (or its equivalent in the appropriate language), followed by a date, 
 &lt;date> element.
 
 #### The source description (&lt;sourceDesc>)
+
+This must contain at least one &lt;bibl> element containing a bibliographic description of the
+source text from which the ELTeC version has been derived. This description might include any or all
+of the following standard TEI bibliographic elements:
+
+- &lt;author>, &lt;title>, &lt;pubPlace>, &lt;publisher>, &lt;date>
+- &lt;idno> may be used if the source text has a standard identifier such as an ISBN or library shelf mark
+- &lt;relatedItem> may be used to provide a bibliographic description of an intermediate source
+- &lt;ref> may be used to supply a URI if the source used is online
 
 #### The profile description (&lt;profileDesc>)
 
