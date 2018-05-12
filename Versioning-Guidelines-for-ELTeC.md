@@ -1,12 +1,13 @@
-Versioning Guidelines for ELTEC – First Draft / open for discussion! 
+Versioning Guidelines for ELTeC – First Draft / open for discussion! 
 
-### ELTEC
-* ELTEC is defined as a kind of super corpus containing sub-corpora for each language collection.
-* ELTEC gets metadata provided by a teiHeader containing metadata for the super corpus.
-* ELTEC metadata will be stored and updated in a repository. 
+### ELTeC
+* ELTeC is defined as a super corpus containing sub-corpora. Each sub-corpus contains novels of a certain language.
+* Each sub-corpus of ELTeC gets a repository.
+* ELTeC gets metadata provided by a teiHeader containing metadata for the super corpus.
+* ELTeC metadata will be stored and updated in a repository.
 
-### Language Collection
-* A language collection is defined as a collection of novels of a certain language. 
+### Sub-corpora for Language Collection
+* A language collection is defined as a set of novels of a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “EN001”, “DE001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 * Each language collection will be stored, changed and updated in a repository, e.g., “EnglishTextCollection”, “GermanTextCollection”
 * Each language collection repository contains different folders for the encoding levels:
@@ -19,16 +20,25 @@ iii.level1: richer TEI Encoding
 
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
 
-v.  scheme: TEI encoding schemes for each level
+Each schema will be stored in a Schema repository. 
 
 ### Versioning
 * GitHub provides versioning control for each editing step (adding data, changing data etc.) 
 
 ### Release
+* Next to the versioning control via GitHub, we will publish ELTeC (including all sub-corpora) on Zenodo.
 * Each release will be published on Zenodo using a GitHub-Zenodo-Bridge.
 * Each release will get a DOI in Zenodo for referencing purposes.
 * Zenodo provides a DOI for each version.
 * Zenodo provides a DOI for all versions together: “This DOI represents all versions, and will always resolve to the latest one”
+* ELTeC will be citable, including a list of corpus editors. 
+
+Advantages:
+* On GitHub we can create, change and update the corpus. 
+* For long-term archiving and referencing purposes, we can use Zenodo. This addresses all important issues concerning data management.
+* Additionally, ELTeC will be more visible and findable by others researchers.
+* Via a GitHub-Zenodo-Bridge, we can easily publish the current version of ELTeC without much effort (see e.g. https://guides.github.com/activities/citable-code/). 
+
 
 ### Release-Definition
 
@@ -36,9 +46,9 @@ Content
 * Each text collection contains several files in different formats (level of encodings). Each release on Zenodo contains all data files the structure of the repository.  
 
 ### Version numbering
-During the Action, we might want to iteratively publish the corpus. Next to a DOI, a version number might be useful to add. A consistent version numbering scheme enables data users to track whether a collection has changed and if a new version is available, determine specifically which version they used before and which version they are working with now set expectations about how each version would differ. (https://www.ands.org.au/working-with-data/data-management/data-versioning) When we use a consistent numbering, we can refer on each release in an easy way, e.g., in a conference abstract where we can refer on “ELTEC Version 1.0.1” and additionally use the DOI for publication references.   
+During the Action, we might want to iteratively publish the corpus. Next to a DOI, a version number might be useful to add. A consistent version numbering scheme enables data users to track whether a collection has changed and if a new version is available, determine specifically which version they used before and which version they are working with now set expectations about how each version would differ. (https://www.ands.org.au/working-with-data/data-management/data-versioning) When we use a consistent numbering, we can refer on each release in an easy way, e.g., in a conference abstract where we can refer on “ELTeC Version 1.0.1” and additionally use the DOI for publication references.   
 Options:
-* ELTEC as a super corpus gets a version number.
+* ELTeC as a super corpus gets a version number.
 * Each subcollection as a sub-corpus gets a version number too.
 
 ### Kind of version number
@@ -47,9 +57,9 @@ We can use a Major.Minor numbering system where a major revision means for examp
 ### Open Questions
 1.  We may regard a new version to be created when there is a change in the structure, contents, or condition of the resource. What kind of change in the data will cause a new version? Do we want to decide this each time individually?
 * This might mean for example that we publish a new version of a subcollection whenever new texts are added, or we publish a new version at a specific point in time based on the Action’s phases?
-2.  If we take ELTEC as a super corpus and the language collections as sub-corpora, should we coordinate the releases of each language collection or do we want to have independently organized release?
+2.  If we take ELTeC as a super corpus and the language collections as sub-corpora, should we coordinate the releases of each language collection or do we want to have independently organized release?
 *   It would be easier to set up independent releases for each language collection. In this way, we need to coordinate the different developments in the language collection. We might assume that they will develop differently (e.g., one language might have already enough text materials in level0 encoding whereas in other language collections we are still collecting and approve text candidates.)
-C)    Names of the authors of ELTEC
-a.    We need to create a list of authors.
+C)    Names of the corpus editors of ELTeC and annotators of ELTeC.
+a.    We need to create and update such a list.
 
  
