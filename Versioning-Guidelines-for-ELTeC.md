@@ -10,7 +10,7 @@ Versioning Guidelines for ELTeC – First Draft / open for discussion!
 ### Sub-corpora for Language Collection
 * A language collection is defined as a set of novels of a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “EN001”, “DE001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
-* Each language collection will be stored, changed and updated in a repository, e.g., “EnglishTextCollection”, “GermanTextCollection”
+* Each language collection will be stored, changed and updated in a repository, e.g., “ENTextCollection”, “DETextCollection”
 * **For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
 * Each language collection repository contains different folders for the encoding levels:
@@ -66,11 +66,15 @@ Options:
 We can use a Major.Minor numbering system where a major revision means for example that substantial data is added, changes in the data model are made. (1.0 -> 2.0). A minor revision may indicate that we renamed or, corrected data (2.0 ->2.1).
 
 ### Open Questions
-1.  We may regard a new version to be created when there is a change in the structure, contents, or condition of the resource. What kind of change in the data will cause a new version? Do we want to decide this each time individually?
+1.  What kind of change in the data will cause a new version on Zenodo? Do we want to decide this each time individually?
+* We may regard a new version to be created when there is a change in the structure, contents, or condition of the resource.
 * This might mean for example that we publish a new version of a subcollection whenever new texts are added, or we publish a new version at a specific point in time based on the Action’s phases?
 2.  If we take ELTeC as a super corpus and the language collections as sub-corpora, should we coordinate the releases of each language collection or do we want to have independently organized release?
 *   It would be easier to set up independent releases for each language collection. In this way, we need to coordinate the different developments in the language collection. We might assume that they will develop differently (e.g., one language might have already enough text materials in level0 encoding whereas in other language collections we are still collecting and approve text candidates.)
-C)    Names of the corpus editors of ELTeC and annotators of ELTeC.
-a.    We need to create and update such a list.
-
- 
+3. How do we want to deal with texts where a language classification is not straightforword?
+* Publication place is a sometimes a problem: e.g. for Portuguese novels published in Brazil or Croatian novels published in Germany. 
+* Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for not well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
+* We may want to rely on the text's language not on publication place or author's citizenship in general. If a text is still problematic to be included in one or another language collection of ELTeC core, it will become a part of the ELTeC extension. 
+* Either way, we should be clear or consistent when deciding which texts will become member of which language collection.
+4. For referencing purposes (e.g. on Zenodo), we should provide names of the corpus editors of ELTeC and annotators of ELTeC.
+* We need to create and update such a list.
