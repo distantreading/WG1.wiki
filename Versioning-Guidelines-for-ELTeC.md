@@ -54,7 +54,7 @@ Advantages:
 ### Release-Definition
 
 Content
-* Each text collection contains several files in different formats (level of encodings). Each release on Zenodo contains all data files the structure of the repository.  
+* Each text collection contains several files in different formats (level of encodings). Each release on Zenodo contains all data files according to the structure of the repository.  
 
 ### Version numbering
 During the Action, we might want to iteratively publish the corpus. Next to a DOI, a version number might be useful to add. A consistent version numbering scheme enables data users to track whether a collection has changed and if a new version is available, determine specifically which version they used before and which version they are working with now set expectations about how each version would differ. (https://www.ands.org.au/working-with-data/data-management/data-versioning) When we use a consistent numbering, we can refer on each release in an easy way, e.g., in a conference abstract where we can refer on “ELTeC Version 1.0.1” and additionally use the DOI for publication references.   
