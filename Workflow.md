@@ -60,3 +60,6 @@ For an overview of versioning guidelines and publication strategy of ELTeC the s
 1. We use GitHub for versioning control of each editing/preparation step. 
 1. We iteratively publish an ELTeC language collection on Zenodo (insert link). 
 
+## Workflow model
+
+![](https://github.com/distantreading/WG1/blob/master/distantreading.github.io/media/ELTeC.png)
