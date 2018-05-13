@@ -13,9 +13,7 @@ its surroundings.
 
 At every level, every novel is represented by a &lt;TEI> element, containing a &lt;teiHeader> 
 and a &lt;text> element. 
-The structure of the TEI Header is the same for each level, 
-and is presented 
-[elsewhere](https://github.com/distantreading/WG1/wiki/teiHeaders)
+The structure of the TEI Header is the same for each level: for details see [this page](https://github.com/distantreading/WG1/wiki/teiHeaders)
 
 
 The following features are encoded in the same way in every ELTeC text, using the elements indicated:
