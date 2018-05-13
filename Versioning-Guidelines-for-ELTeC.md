@@ -11,7 +11,7 @@ Versioning Guidelines for ELTeC – First Draft / open for discussion!
 * A language collection is defined as a set of novels of a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “EN001”, “DE001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 * Each language collection will be stored, changed and updated in a repository, e.g., “EnglishTextCollection”, “GermanTextCollection”
-* For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)
+*** For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
 * Each language collection repository contains different folders for the encoding levels:
 
