@@ -11,7 +11,7 @@ Versioning Guidelines for ELTeC – First Draft / open for discussion!
 * A language collection is defined as a set of novels of a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “EN001”, “DE001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 * Each language collection will be stored, changed and updated in a repository, e.g., “EnglishTextCollection”, “GermanTextCollection”
-*** For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
+* **For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
 * Each language collection repository contains different folders for the encoding levels:
 
@@ -24,6 +24,14 @@ iii.level1: richer TEI Encoding
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
 
 Each schema will be stored in a Schema repository. 
+
+Advantages: 
+* This could be a useful approach, if we take into account that we will have texts in some collections which might not be represented in the richer encoding levels.
+* This might depend on the data we can get and produce. There might be language collections for which we don't get texts which are initially fully encoded according to level 1 or can be encoded during the Action. 
+
+Disadvantage: 
+* Of course, a drawback of this approach would be that we need to take care of the consistence of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
+
 
 ### Versioning
 * GitHub provides versioning control for each editing step (adding data, changing data etc.) 
