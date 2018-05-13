@@ -1,3 +1,6 @@
+* For selection guidelines see [Sampling for ELTeC](https://distantreading.github.io/sampling_proposal.html)
+
+
 | Novel ID | Author surname | Author other names | Author year of birth | Author sex (M, F, U) | Title                                     | Date 1st edition | edition count [1] | online count [2] | size (pp) | Publication place [4] | Publisher | Language | Canonized [3] | topics                | Available from                                        | Comments                                     |
 |----------|--------------------------|-----------------------|----------------------|----------------------|-------------------------------------------|------------------|-------------------|------------------|-----------|-----------------------|-----------|----------|---------------|-----------------------|-------------------------------------------------------|----------------------------------------------|
 |          | Forster                  | Edward Morgan         | 1879                 | M                    | Howards End                               | 1910             | 484               | 148              | 319       |                       |           | English  |               | social class; sisters | http://www.gutenberg.org/files/2891/2891-h/2891-h.htm |                                              |
