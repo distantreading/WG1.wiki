@@ -6,7 +6,7 @@
 
 [[textFeatures]] Draft table of textual features and their encodings
 
-[[ELTeC-List-of-Candidates]] Draft talbe for novel candidates
+[[ELTeC-List-of-Candidates]] Draft table for text candidates
 
 [[Online-Text-Collections]] Some links to less well known collections
 
