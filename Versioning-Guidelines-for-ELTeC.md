@@ -1,21 +1,22 @@
 Versioning Guidelines for ELTeC – First Draft / open for discussion! 
 
 ### ELTeC
-* ELTeC is defined as a super corpus containing sub-corpora. Each sub-corpus contains novels of a certain language.
-* Each sub-corpus of ELTeC gets a repository.
-* ELTeC gets metadata provided by a teiHeader containing metadata for the super corpus.
-* ELTeC metadata will be stored and updated in a repository.
-* **For text features (TEI encoding) see [[textFeatures]]**
+* ELTeC is defined as a collection of sub-corpora. Each sub-corpus contains novels in a different language.
+* Each ELTeC sub-corpus is stored in its own repository.
+* Metadata for the whole ELTeC collection is provided by a teiHeader. Metadata for individual texts is 
+provided by a teiHeader in each text.
+* ELTeC metadata is stored and updated in a repository along with the texts.
+* All ELTeC texts are stored in a TEI format. For details see [[textFeatures]]
 
 ### Sub-corpora for Language Collection
-* A language collection is defined as a set of novels of a certain language. 
+* A language collection is defined as a set of novels in a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “EN001”, “DE001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
-* Each language collection will be stored, changed and updated in a repository, e.g., “ENTextCollection”, “DETextCollection”
+* Each language collection will be stored, changed and updated in a repository, e.g., “ENTeC”, “DETeC” etc.
 * **For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
 * Each language collection repository contains different folders for the encoding levels:
 
-i. Orig: for the original data (all available inputs formats)
+i. Orig: for the original data (all available input formats)
 
 ii. level0: basic TEI Encoding
 
@@ -30,7 +31,7 @@ Advantages:
 * This might depend on the data we can get and produce. There might be language collections for which we don't get texts which are initially fully encoded according to level 1 or can be encoded during the Action. 
 
 Disadvantage: 
-* Of course, a drawback of this approach would be that we need to take care of the consistence of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
+* Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
 
 
 ### Versioning
@@ -71,10 +72,10 @@ We can use a Major.Minor numbering system where a major revision means for examp
 * This might mean for example that we publish a new version of a subcollection whenever new texts are added, or we publish a new version at a specific point in time based on the Action’s phases?
 2.  If we take ELTeC as a super corpus and the language collections as sub-corpora, should we coordinate the releases of each language collection or do we want to have independently organized release?
 *   It would be easier to set up independent releases for each language collection. In this way, we need to coordinate the different developments in the language collection. We might assume that they will develop differently (e.g., one language might have already enough text materials in level0 encoding whereas in other language collections we are still collecting and approve text candidates.)
-3. How do we want to deal with texts where a language classification is not straightforword?
+3. How do we want to deal with texts where a language classification is not straightforward?
 * Publication place is a sometimes a problem: e.g. for Portuguese novels published in Brazil or Croatian novels published in Germany. 
-* Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for not well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
+* Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for less well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
 * We may want to rely on the text's language not on publication place or author's citizenship in general. If a text is still problematic to be included in one or another language collection of ELTeC core, it will become a part of the ELTeC extension. 
 * Either way, we should be clear or consistent when deciding which texts will become member of which language collection.
 4. For referencing purposes (e.g. on Zenodo), we should provide names of the corpus editors of ELTeC and annotators of ELTeC.
-* We need to create and update such a list.
+* We do not need to create and update such a list: it can be automatically generated from the metadata supplied with each text
