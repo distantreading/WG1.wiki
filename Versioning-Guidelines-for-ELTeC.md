@@ -24,21 +24,25 @@ iii.level1: richer TEI Encoding
 
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
 
+_I don't agree that different level encodings should be held in different folders (LB)_
+
 Each schema will be stored in a Schema repository. 
 
 Advantages: 
 * This could be a useful approach, if we take into account that we will have texts in some collections which might not be represented in the richer encoding levels.
 * This might depend on the data we can get and produce. There might be language collections for which we don't get texts which are initially fully encoded according to level 1 or can be encoded during the Action. 
 
+_It is almost certain to be the case that most texts will be archived initially either at level 1 or at level 0. Since level 0 can always be automatically generated from level 1 (but not the reverse), there is no point in storing level 0 if level 1 exists, and we probably won't have time to generate level 1 if only level 0 is available (LB)_
+
 Disadvantage: 
 * Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
-
+_*IF* a level 1 text is made from a level 0 one, then it should replace it, so consistency should not be an issue_
 
 ### Versioning
 * GitHub provides versioning control for each editing step (adding data, changing data etc.) 
 
 ### Release
-* Next to the versioning control via GitHub, we will publish ELTeC (including all sub-corpora) on Zenodo.
+* Separately from the versioning control via GitHub, we will publish identified releases of ELTeC (including all sub-corpora) on Zenodo.
 * Each release will be published on Zenodo using a GitHub-Zenodo-Bridge.
 * Each release will get a DOI in Zenodo for referencing purposes.
 * Zenodo provides a DOI for each version.
@@ -48,6 +52,7 @@ Disadvantage:
 Advantages:
 * On GitHub we can create, change and update the corpus. 
 * For long-term archiving and referencing purposes, we can use Zenodo. This addresses all important issues concerning data management.
+_What important issues are those and why doesnt github deal with them?  (LB)_
 * Additionally, ELTeC will be more visible and findable by others researchers.
 * Via a GitHub-Zenodo-Bridge, we can easily publish the current version of ELTeC without much effort (see e.g. https://guides.github.com/activities/citable-code/). 
 
