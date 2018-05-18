@@ -56,5 +56,6 @@ start of the document:
 <?xml-model href="https://distantreading.github.io/Schema/eltec-1.rnc" type="application/relax-ng-compact-syntax"?>
 ```
 For full information about the TEI ODD from which the schemas are derived, see
-https://distantreading.github.io/encoding_scheme.html
+- https://distantreading.github.io/Schema/eltec-0.html (level 0)
+- https://distantreading.github.io/Schema/eltec-1.html (level 1)
 
