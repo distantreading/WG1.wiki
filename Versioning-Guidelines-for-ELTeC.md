@@ -34,6 +34,8 @@ Advantages:
 
 _It is almost certain to be the case that most texts will be archived initially either at level 1 or at level 0. Since level 0 can always be automatically generated from level 1 (but not the reverse), there is no point in storing level 0 if level 1 exists, and we probably won't have time to generate level 1 if only level 0 is available (LB)_
 
+_I agree with LB, keeping the consistency can become a headache, why not keep it simple? (Michal Kren)_
+
 Disadvantage: 
 * Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
 _*IF* a level 1 text is made from a level 0 one, then it should replace it, so consistency should not be an issue_
@@ -82,5 +84,8 @@ We can use a Major.Minor numbering system where a major revision means for examp
 * Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for less well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
 * We may want to rely on the text's language not on publication place or author's citizenship in general. If a text is still problematic to be included in one or another language collection of ELTeC core, it will become a part of the ELTeC extension. 
 * Either way, we should be clear or consistent when deciding which texts will become member of which language collection.
+
+_I think the major concern here should be the language, i.e. whether Hesse used standard or Swiss German. This may not be easy to decide, but I think it should be up to the people who collect German and Swiss texts to judge this. I am afraid that we can hardly arrive at uniform criteria. By the way, most of the Czech 19th century writers were citizens of Austro-Hungarian Empire where a number of very different languages were used :) (Michal Kren)_
+
 4. For referencing purposes (e.g. on Zenodo), we should provide names of the corpus editors of ELTeC and annotators of ELTeC.
 * We do not need to create and update such a list: it can be automatically generated from the metadata supplied with each text
