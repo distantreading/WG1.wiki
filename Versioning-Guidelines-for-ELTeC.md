@@ -2,6 +2,7 @@ Versioning Guidelines for ELTeC – First Draft / open for discussion!
 
 ### ELTeC
 * ELTeC is defined as a collection of sub-corpora. Each sub-corpus contains novels in a different language.
+* ELTeC is stored in its own organization.
 * Each ELTeC sub-corpus is stored in its own repository.
 * Metadata for the whole ELTeC collection is provided by a teiHeader. Metadata for individual texts is 
 provided by a teiHeader in each text.
@@ -9,10 +10,10 @@ provided by a teiHeader in each text.
 * All ELTeC texts are stored in a TEI format. For details see [[textFeatures]]
 
 ### Sub-corpora for Language Collection
-* A language collection is defined as a set of novels in a certain language. 
+* A language collection is defined as a set of 100 novels in a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “EN001”, “DE001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
-* Each language collection will be stored, changed and updated in a repository, e.g., “ENTeC”, “DETeC” etc.
-* **For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
+* Each language collection will be stored, changed and updated in a repository, e.g., “ELTeC-de”, “ELTeC-en” etc. (This allows for sub-collections with German texts labeled as "ELTeC-de-at" CS_)
+* *For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
 * Each language collection repository contains different folders for the encoding levels:
 
@@ -25,6 +26,7 @@ iii.level1: richer TEI Encoding
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
 
 _I don't agree that different level encodings should be held in different folders (LB)_
+_Could you explain why? (CO)_
 
 Each schema will be stored in a Schema repository. 
 
@@ -35,6 +37,8 @@ Advantages:
 _It is almost certain to be the case that most texts will be archived initially either at level 1 or at level 0. Since level 0 can always be automatically generated from level 1 (but not the reverse), there is no point in storing level 0 if level 1 exists, and we probably won't have time to generate level 1 if only level 0 is available (LB)_
 
 _I agree with LB, keeping the consistency can become a headache, why not keep it simple? (Michal Kren)_
+
+_We don't know for sure which texts we will get for each language. Only looking at level 1 encoding, we might exclude less represented languages. We also need to think of the level 2 encoding (which should be realized with the w-element and attributes for pos and lemma). (CO)_ 
 
 Disadvantage: 
 * Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
@@ -54,9 +58,26 @@ _*IF* a level 1 text is made from a level 0 one, then it should replace it, so c
 Advantages:
 * On GitHub we can create, change and update the corpus. 
 * For long-term archiving and referencing purposes, we can use Zenodo. This addresses all important issues concerning data management.
-_What important issues are those and why doesnt github deal with them?  (LB)_
 * Additionally, ELTeC will be more visible and findable by others researchers.
 * Via a GitHub-Zenodo-Bridge, we can easily publish the current version of ELTeC without much effort (see e.g. https://guides.github.com/activities/citable-code/). 
+
+_What important issues are those and why doesnt github deal with them?  (LB)_ 
+
+
+_Important point I: Archiving requires a stable institution which guarantees services. Zenodo’s perspective: “Built and developed by researchers, to ensure that everyone can join in Open Science.” (http://about.zenodo.org/) GitHub is strictly speaking an enterprise without such guarantees for researcher. Important point II: Zenodo provides DOI for stable referencing. GitHub does not provide DOI. Important point III: We are findable on Zenodo -> visibility. (CO)_ 
+
+### Licence
+The overall goal of the licence should be to encourage re-use, to make sure the creators of the collections receive proper academic credit, and to ensure our COST Action serves as a model for open access to textual resources. We talked about many options and scenarios and have come to the conclusion that the best licence would be a Creative Commons Attribution ("CC BY" for short) licence. Find out what this licence means here: https://creativecommons.org/licenses/by/4.0/
+
+First of all, it should be clear that this licence does not apply to the text itself, as all texts we use are in the public domain. The licence also does not apply to the metadata, as (largely) factual data cannot and should not be copyrighted. This means the licence only applies to the TEI markup in the files or to any other annotations we may add.
+
+The CC BY licence will ensure that other people can do almost anything with these texts, such as download them, annotate them, modify them, analyse them, integrate them into their own text collection, and republish any of these new versions. The only condition is that they mention the licence of the source (CC BY) and attribute the creators of the text collection (ideally by mentioning both the ELTeC URL and the names of the editors).
+
+We have decided not to apply any more restrictive conditions on re-use, such as the non-commercial condition (NC), the no-derivatives condition (ND) or the "share-alike" condition (SA), as they restrict the flexibility with which our texts can be re-used. Such additional restrictions may also discourage potential users from using the texts in situations where they are unsure about the exact scope of the restriction.
+
+There is one more issue regarding licencing, that of compatibility issues. If we come across a text that is relevant to an ELTeC collection according to the selection criteria, and it is available in a full-text digital format, maybe even with XML-TEI markup, but the licence is for example "CC BY-SA", "CC BY-ND" or "CC BY-NC", what do we do? Again, the licence can only apply to the markup, not the text. Strictly speaking, however, we would not be allowed to reuse the text with its markup and give it a less restrictive licence, using "CC BY". One way out would be to assume basic TEI markup cannot be copyrighted and any existing, more fancy markup would be either removed or replaced by our own fancy markup. However, if such a situation should occur, we recommend contacting the original editors of the texts and asking them for permission to use and re-licence the text with a "CC BY" licence.
+
+To sum this all up: We propose to licence all ELTeC collections with a Creative Commons Attribution (CC BY) licence which applies to the markup, not the text itself.
 
 
 ### Release-Definition
@@ -78,7 +99,7 @@ We can use a Major.Minor numbering system where a major revision means for examp
 * We may regard a new version to be created when there is a change in the structure, contents, or condition of the resource.
 * This might mean for example that we publish a new version of a subcollection whenever new texts are added, or we publish a new version at a specific point in time based on the Action’s phases?
 2.  If we take ELTeC as a super corpus and the language collections as sub-corpora, should we coordinate the releases of each language collection or do we want to have independently organized release?
-*   It would be easier to set up independent releases for each language collection. In this way, we need to coordinate the different developments in the language collection. We might assume that they will develop differently (e.g., one language might have already enough text materials in level0 encoding whereas in other language collections we are still collecting and approve text candidates.)
+*   It would be easier to set up independent releases for each language collection. In this way, we need to coordinate the different developments in the language collection. We might assume that they will develop differently (e.g., one language might have already enough text materials in level0 encoding whereas in other language collections we are still collecting and approve text candidates.) 
 3. How do we want to deal with texts where a language classification is not straightforward?
 * Publication place is a sometimes a problem: e.g. for Portuguese novels published in Brazil or Croatian novels published in Germany. 
 * Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for less well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
