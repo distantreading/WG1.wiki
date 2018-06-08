@@ -21,8 +21,8 @@ Support/help: Coordinate with the Sampling Support Team: Pieter, Diana and Carol
 
 For an overview of all encoding schemas see [here](https://github.com/distantreading/WG1/wiki/textFeatures) and for documentation of all encoding schemas of ELTeC see
 
-* Schema level0: basic TEI Encoding (insert link)
-* Schema level1: richer TEI Encoding (insert link)
+* Schema level0: basic TEI Encoding [here] (https://distantreading.github.io/Schema/eltec-0.html)
+* Schema level1: richer TEI Encoding [here] (https://distantreading.github.io/Schema/eltec-1.html)
 * Schema level2: richer TEI Encoding with tokenization and linguistic annotation (insert link)
 
 
