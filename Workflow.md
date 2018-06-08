@@ -11,7 +11,7 @@ For a description of the selection criteria of _ELTeC core_ see [here](https://d
 
 Note: You may need to get access to the repository. Please contact: tba.
 
-Note: If your text doesn't fullfill the criteria, it could be integrated in _ELTeC extension_. Contact support team.
+Note: If your text doesn't fulfill the criteria, it could be integrated in _ELTeC extension_. Contact support team.
 
 
 Support/help: Coordinate with the Sampling Support Team: Pieter, Diana and Carolin.
@@ -48,7 +48,7 @@ If your text is alreay in a machine-readable format, you need to convert it to T
 
 tba
 
-Support/help: See Introduction to TEI and ELTeC encoding by Lou [here](https://github.com/distantreading/distantreading.github.io#training-school-on-optical-character-recognition-and-text-encoding-for-the-production-of-eltec-university-of-w%C3%BCrzburg-16-17-april-2018). 
+Support/help: See Introduction to TEI and ELTeC encoding by Lou [here](https://distantreading.github.io/Training). 
 
 Coordinate with the Encoding Support Team: Lou, Carolin (tba). 
 
