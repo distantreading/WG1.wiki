@@ -40,8 +40,10 @@ _It is almost certain to be the case that most texts will be archived initially 
 _I agree with LB, keeping the consistency can become a headache, why not keep it simple? (Michal Kren)_
 
 _We don't know for sure which texts we will get for each language. Only looking at level 1 encoding, we might exclude less represented languages. We also need to think of the level 2 encoding (which should be realized with the w-element and attributes for pos and lemma). (CO)_ 
-_ It's true that we don't know whether there's any correlation between likely encoding level and language; I doubt it though. (LB)_
-_ I agree that some thought about the level 2 encoding scheme would be useful! (LB)_ 
+
+_It's true that we don't know whether there's any correlation between likely encoding level and language; I doubt it though. (LB)_
+
+_I agree that some thought about the level 2 encoding scheme would be useful! (LB)_ 
 
 Disadvantage: 
 * Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
@@ -53,7 +55,7 @@ _*IF* a level 1 text is made from a level 0 one, then it should replace it, so c
 ### Release
 * Separately from the versioning control via GitHub, we will publish identified releases of ELTeC (including all sub-corpora) on Zenodo.
 * Each release will be published on Zenodo using a GitHub-Zenodo-Bridge.
- _ Actually, all we need to do is register on Zenodo, and then do a release on Github: ZENODO will do the archiving automatically (LB) _ 
+_Actually, all we need to do is register on Zenodo, and then do a release on Github: ZENODO will do the archiving automatically (LB)_ 
 * Each release will get a DOI in Zenodo for referencing purposes.
 * Zenodo provides a DOI for each version.
 * Zenodo provides a DOI for all versions together: “This DOI represents all versions, and will always resolve to the latest one”
@@ -64,8 +66,9 @@ Advantages:
 * For long-term archiving and referencing purposes, we can use Zenodo. This addresses all important issues concerning data management.
 * Additionally, ELTeC will be more visible and findable by others researchers.
 * Via a GitHub-Zenodo-Bridge, we can easily publish the current version of ELTeC without much effort (see e.g. https://guides.github.com/activities/citable-code/). 
-
-_Important point I: Archiving requires a stable institution which guarantees services. Zenodo’s perspective: “Built and developed by researchers, to ensure that everyone can join in Open Science.” (http://about.zenodo.org/) GitHub is strictly speaking an enterprise without such guarantees for researcher (and has recently been acquired by Microsoft) Important point II: Zenodo provides DOI for stable referencing. GitHub does not provide DOI. Important point III: We are findable on Zenodo -> visibility. (CO)_ 
+* Archiving requires a stable institution which guarantees services. Zenodo’s perspective: “Built and developed by researchers, to ensure that everyone can join in Open Science.” (http://about.zenodo.org/) GitHub is strictly speaking an enterprise without such guarantees for researcher (and has recently been acquired by Microsoft)
+* Zenodo provides DOI for stable referencing. GitHub does not provide DOI. 
+* We are findable on Zenodo -> visibility. 
 
 ### Licence
 The overall goal of the licence should be to encourage re-use, to make sure the creators of the collections receive proper academic credit, and to ensure our COST Action serves as a model for open access to textual resources. We talked about many options and scenarios and have come to the conclusion that the best licence would be a Creative Commons Attribution ("CC BY" for short) licence. Find out what this licence means here: https://creativecommons.org/licenses/by/4.0/
