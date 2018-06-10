@@ -9,7 +9,7 @@ For a description of the selection criteria of _ELTeC core_ see [here](https://d
 
 1. Check whether the text candidate fulfills the sampling criteria “Eligibility” (basic requirements). 
 1. Decide which language collection should receive the text candidate (based on the text’s language).   
-1. Check whether the text candidate affects the “Composition“ (balancing).
+1. Check whether the text candidate affects the “Composition“ (balancing). A metadata collection list could be useful for monitoring the composition of the language collection, e.g. something like https://github.com/distantreading/WG1/wiki/ELTeC-List-of-Candidates. 
 1. Check whether the license of the text candidate is compatible with the license ELTeC requires (insert link).
 1. Upload your original data into the **Orig** folder of the **language collection repository**. (insert link to ELTeC Organization)
 
