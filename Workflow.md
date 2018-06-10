@@ -1,11 +1,15 @@
 First Draft / open for discussion!
 
+## 0. Contribution
+1. Contact persons fpr contributions are tba
+1. Invitation to the relevant language collection repository 
+
 ## 1. Text selection
 For a description of the selection criteria of _ELTeC core_ see [here](https://distantreading.github.io/sampling_proposal.html).
 
-1. Check whether the text candidate fulfills the sampling criteria “Level 1 Eligibility” (basic requirements). 
+1. Check whether the text candidate fulfills the sampling criteria “Eligibility” (basic requirements). 
 1. Decide which language collection should receive the text candidate (based on the text’s language).   
-1. Check whether the text candidate affects the “Level 2 composition“ (balancing).
+1. Check whether the text candidate affects the “Composition“ (balancing).
 1. Check whether the license of the text candidate is compatible with the license ELTeC requires (insert link).
 1. Upload your original data into the **Orig** folder of the **language collection repository**. (insert link to ELTeC Organization)
 
