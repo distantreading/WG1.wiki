@@ -1,8 +1,8 @@
 First Draft / open for discussion!
 
 ## 0. Contribution
-1. Contact persons fpr contributions are tba
-1. Invitation to the relevant language collection repository 
+1. Contact persons for contributions are tba
+1. Invitation to the language collection repository 
 
 ## 1. Text selection
 For a description of the selection criteria of _ELTeC core_ see [here](https://distantreading.github.io/sampling_proposal.html).
