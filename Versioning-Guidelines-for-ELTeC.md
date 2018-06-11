@@ -45,6 +45,8 @@ _It's true that we don't know whether there's any correlation between likely enc
 
 _I agree that some thought about the level 2 encoding scheme would be useful! (LB)_ 
 
+_Maybe I am missing something, but we will surely look not only at level 1 encoding. The point is -- as far as I understand it correctly -- that each text should be maintained only in the highest level available, provided that the lower-level encodings can be obtained automatically. Then, if anyone would need e.g. level 0 encoding of a level 1-encoded text, they could use a level1->level0 conversion provided by the project. This mechanism would be especially straightforward if it was possible to generate level 1 from level 2 automatically, and I think this is something we should aim for anyway, because we should try not to lose any information going up from level n to level n+1. But perhaps there are other considerations or constraints I don't know about... (Michal Kren)_
+
 Disadvantage: 
 * Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
 _*IF* a level 1 text is made from a level 0 one, then it should replace it, so consistency should not be an issue (LB)_
