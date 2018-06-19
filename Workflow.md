@@ -18,7 +18,7 @@ Note: You may need to get access to the repository. Please contact: tba.
 Note: If your text doesn't fulfill the criteria, it could be integrated in _ELTeC extension_. Contact support team.
 
 
-Support/help: Coordinate with the Sampling Support Team: Pieter, Diana, Lou and Carolin.
+Support/help: Coordinate with the Sampling Support Team: Pieter, Diana, Lou, Borja and Carolin.
 
 
 ## 2.Text encoding
