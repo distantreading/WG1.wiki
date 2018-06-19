@@ -3,7 +3,7 @@ Versioning Guidelines for ELTeC – First Draft / open for discussion!
 ### ELTeC
 * ELTeC is defined as a collection of sub-corpora. Each sub-corpus contains novels in a different language.
 * ELTeC is stored in its own organization (cf. [https://github.com/COST-ELTeC](https://github.com/COST-ELTeC)).
-* Each ELTeC sub-corpus is stored in its own repository.
+* Each ELTeC sub-corpus (language collection) is stored in its own repository.
 * Metadata for the whole ELTeC collection is provided by a teiHeader. Metadata for individual texts is 
 provided by a teiHeader in each text.
 * ELTeC metadata is stored and updated in a repository along with the texts.
