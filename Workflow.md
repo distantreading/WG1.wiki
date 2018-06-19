@@ -32,33 +32,37 @@ For an overview of all encoding schemas see [here](https://github.com/distantrea
 
 #### Option A: Your text is TEI encoded
 
-Check whether your text is valid according to ELTeC’s basic encoding schema (level0), ELTeC’s richer encoding schema (level1) and/or ELTeC’s richer encoding schema (level2). Ideally, each text will be represented in all encoding level. Begin with the encoding schema which fits your text best. 
+1. Choose whether to convert your text into ELTeC_0 or ELTeC_1. (See [here](https://github.com/distantreading/WG1/wiki/textFeatures) for the differences) You will probably need to remove less of the
+existing markup for ELTeC_1. If the text you are starting from has very little or no markup, it may be easier to aim for ELTeC_0.   Either is acceptable, provided that the result is valid according to one
+of the ELTeC schemas. 
 
-1. Check which encoding schema fits your texts best.
-1. You might need to remove some mark up.
-1. You might need to add mark up.
-1. Add metadata into the teiHeader.
-1. Check whether you can address more than one encoding schema.
-1. Validate your text with the respective schema(s).
-1. Upload the text in the appropriate language collection, in the appropriate encoding folder (level0-level2), and name it accordingly (e.g. EN001).
+1. Check that all the metadata required is correctly specified in the TEI Header. Again, you may need to remove or comment out some existing tagging. For a summary of what is required see [here](https://github.com/distantreading/WG1/wiki/teiHeaders).
+
+1. Make sure your text is valid! Use a validating XML editor such as oXygen, or a command line validator such as xmllint or jing.
+
+1. Upload your text to the Incoming folder inside the appropriate language collection. The filename should be (tba)
 
 #### Option B: Your text is in HTML, PDF, word, markdown, plain text
-If your text is alreay in a machine-readable format, you need to convert it to TEI XML. 
 
-1. Convert your file to TEI XML by using [oxgarage](http://www.tei-c.org/oxgarage/), tba.
+If your text is already in a machine-readable format, you will need to convert it. 
+
+1. Convert your file to TEI XML, for example by using [oxgarage](http://www.tei-c.org/oxgarage/), or some other conversion program
+
+1. Check out the sample conversions used by the [ELTEC Sampler](http://https://github.com/distantreading/WG1/tree/master/Sampler) for example
+
 1. Continue with **Option A**. 
 
 #### Option C: Your text is not digitized. 
 
 tba
 
-Support/help: See Introduction to TEI and ELTeC encoding by Lou [here](https://distantreading.github.io/Training). 
+Support/help: For a workshop introduction to TEI and ELTeC encoding [here](https://distantreading.github.io/Training). 
 
-Coordinate with the Encoding Support Team: Lou, Carolin (tba). 
+Coordinate with the Encoding Support Team: Lou, Carolin (tba). (set up an email? wiki page?)
 
 ## 3.	Publication
 
-For an overview of versioning guidelines and publication strategy of ELTeC the see [here](https://github.com/distantreading/WG1/wiki/Versioning-Guidelines-for-ELTeC)
+For an overview of versioning guidelines and publication strategy of ELTeC see [here](https://github.com/distantreading/WG1/wiki/Versioning-Guidelines-for-ELTeC)
 
 1. Your text contribution will be included in the ELTeC data life circle. 
 1. We use GitHub for versioning control of each editing/preparation step. 
