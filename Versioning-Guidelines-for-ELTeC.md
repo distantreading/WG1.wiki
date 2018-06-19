@@ -47,7 +47,7 @@ _I agree that some thought about the level 2 encoding scheme would be useful! (L
 
 _Maybe I am missing something, but we will surely look not only at level 1 encoding. The point is -- as far as I understand it correctly -- that each text should be maintained only in the highest level available, provided that the lower-level encodings can be obtained automatically. Then, if anyone would need e.g. level 0 encoding of a level 1-encoded text, they could use a level1->level0 conversion provided by the project. This mechanism would be especially straightforward if it was possible to generate level 1 from level 2 automatically, and I think this is something we should aim for anyway, because we should try not to lose any information going up from level n to level n+1. But perhaps there are other considerations or constraints I don't know about... (Michal Kren)_
 
-_I totally agree that we should aim for the highest encoding possible for each text. WG2 points out that for the level 2 encoding (w-element with pos + lemma) they would like to remove mark such as highlighting in order to avoid conflicting hierarchies between the word-level and the mark up. In this way, the schemas would represent different information (not adding up information)._
+_I totally agree that we should aim for the highest encoding possible for each text. WG2 points out that for the level 2 encoding (w-element with pos + lemma) they would like to remove markup such as highlighting in order to avoid conflicting hierarchies between the word-level elements and the mark up elements. In this way, the schemas would represent different information (not adding up information)._
 
 Disadvantage: 
 * Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
@@ -59,7 +59,7 @@ _*IF* a level 1 text is made from a level 0 one, then it should replace it, so c
 ### Release
 * Separately from the versioning control via GitHub, we will publish identified releases of ELTeC (including all sub-corpora) on Zenodo.
 * Each release will be published on Zenodo using a GitHub-Zenodo-Bridge.
-_Actually, all we need to do is register on Zenodo, and then do a release on Github: ZENODO will do the archiving automatically (LB)_ 
+_Actually, all we need to do is register on Zenodo, and then do a release on Github: ZENODO will do the archiving automatically (LB)_ _Correct (CO)_
 * Each release will get a DOI in Zenodo for referencing purposes.
 * Zenodo provides a DOI for each version.
 * Zenodo provides a DOI for all versions together: “This DOI represents all versions, and will always resolve to the latest one”
