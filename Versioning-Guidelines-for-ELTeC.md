@@ -93,6 +93,7 @@ To sum this all up: We propose to licence all ELTeC collections with a Creative 
 
 Content
 * Each text collection contains several files in different formats (level of encodings). Each release on Zenodo contains all data files according to the structure of the repository.  
+* We will set up independent releases for each language collection. In this way, we need to coordinate the different developments in each language collection.
 
 ### Version numbering
 During the Action, we might want to iteratively publish the corpus. Next to a DOI, a version number might be useful to add. A consistent version numbering scheme enables data users to track whether a collection has changed and if a new version is available, determine specifically which version they used before and which version they are working with now set expectations about how each version would differ. (https://www.ands.org.au/working-with-data/data-management/data-versioning) When we use a consistent numbering, we can refer on each release in an easy way, e.g., in a conference abstract where we can refer on “ELTeC Version 1.0.1” and additionally use the DOI for publication references.   
@@ -104,11 +105,6 @@ Options:
 We can use a Major.Minor numbering system where a major revision means for example that substantial data is added, changes in the data model are made. (1.0 -> 2.0). A minor revision may indicate that we renamed or, corrected data (2.0 ->2.1).
 
 ### Open Questions
-1.  What kind of change in the data will cause a new version on Zenodo? Do we want to decide this each time individually?
-* We may regard a new version to be created when there is a change in the structure, contents, or condition of the resource.
-* This might mean for example that we publish a new version of a subcollection whenever new texts are added, or we publish a new version at a specific point in time based on the Action’s phases?
-2.  If we take ELTeC as a super corpus and the language collections as sub-corpora, should we coordinate the releases of each language collection or do we want to have independently organized release?
-*   It would be easier to set up independent releases for each language collection. In this way, we need to coordinate the different developments in the language collection. We might assume that they will develop differently (e.g., one language might have already enough text materials in level0 encoding whereas in other language collections we are still collecting and approve text candidates.) 
 3. How do we want to deal with texts where a language classification is not straightforward?
 * Publication place is a sometimes a problem: e.g. for Portuguese novels published in Brazil or Croatian novels published in Germany. 
 * Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for less well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
@@ -118,4 +114,4 @@ We can use a Major.Minor numbering system where a major revision means for examp
 _I think the major concern here should be the language, i.e. whether Hesse used standard or Swiss German. This may not be easy to decide, but I think it should be up to the people who collect German and Swiss texts to judge this. I am afraid that we can hardly arrive at uniform criteria. By the way, most of the Czech 19th century writers were citizens of Austro-Hungarian Empire where a number of very different languages were used :) (Michal Kren)_
 
 4. For referencing purposes (e.g. on Zenodo), we should provide names of the corpus editors of ELTeC and annotators of ELTeC.
-* We do not need to create and update such a list: it can be automatically generated from the metadata supplied with each text
+* We do not need to create and update such a list: it can be automatically generated from the metadata supplied with each text or with the metadata for ELTeC as a corpus. 
