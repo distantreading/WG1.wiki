@@ -54,7 +54,6 @@ If your text is already in a machine-readable format, you will need to convert i
 
 #### Option C: Your text is not digitized. 
 
-tba
 
 Support/help: For a workshop introduction to TEI and ELTeC encoding [here](https://distantreading.github.io/Training). 
 
