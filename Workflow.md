@@ -58,7 +58,7 @@ tba
 
 Support/help: For a workshop introduction to TEI and ELTeC encoding [here](https://distantreading.github.io/Training). 
 
-Coordinate with the Encoding Support Team: Lou, Carolin (tba). (set up an email? wiki page?)
+Coordinate with the Encoding Support Team: Lou (tba), Carolin (carolin.odebrecht@hu-berlin.de).
 
 ## 3.	Publication
 
