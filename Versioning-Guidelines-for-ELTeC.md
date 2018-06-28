@@ -16,7 +16,7 @@ provided by a teiHeader in each text.
 
 * *For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
-* Each language collection repository contains different folders for the encoding levels:
+* Each language collection repository contains different folders for the encoding levels. A text is stored either in the level0 or level1 folders depending on the encoding level of the text. (If a text gets a richer encoding, e.g., from level0 to level1, it will be stored in level1. We will not store texts in both encodings at the same time.)
 
 i. Orig: for the original data (all available input formats)
 
@@ -26,33 +26,7 @@ iii.level1: richer TEI Encoding
 
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
 
-_I don't agree that different level encodings should be held in different folders (LB)_
-_Could you explain why? (CO)_
-_Just seems unnecessary complication. and it also makes it harder to detect when we have kept an out of date version.  (LB)_
-
 Each schema will be stored in a Schema repository. 
-
-Advantages: 
-* This could be a useful approach, if we take into account that we will have texts in some collections which might not be represented in the richer encoding levels.
-* This might depend on the data we can get and produce. There might be language collections for which we don't get texts which are initially fully encoded according to level 1 or can be encoded during the Action. 
-
-_It is almost certain to be the case that most texts will be archived initially either at level 1 or at level 0. Since level 0 can always be automatically generated from level 1 (but not the reverse), there is no point in storing level 0 if level 1 exists, and we probably won't have time to generate level 1 if only level 0 is available (LB)_
-
-_I agree with LB, keeping the consistency can become a headache, why not keep it simple? (Michal Kren)_
-
-_We don't know for sure which texts we will get for each language. Only looking at level 1 encoding, we might exclude less represented languages. We also need to think of the level 2 encoding (which should be realized with the w-element and attributes for pos and lemma). (CO)_ 
-
-_It's true that we don't know whether there's any correlation between likely encoding level and language; I doubt it though. (LB)_
-
-_I agree that some thought about the level 2 encoding scheme would be useful! (LB)_ 
-
-_Maybe I am missing something, but we will surely look not only at level 1 encoding. The point is -- as far as I understand it correctly -- that each text should be maintained only in the highest level available, provided that the lower-level encodings can be obtained automatically. Then, if anyone would need e.g. level 0 encoding of a level 1-encoded text, they could use a level1->level0 conversion provided by the project. This mechanism would be especially straightforward if it was possible to generate level 1 from level 2 automatically, and I think this is something we should aim for anyway, because we should try not to lose any information going up from level n to level n+1. But perhaps there are other considerations or constraints I don't know about... (Michal Kren)_
-
-_I totally agree that we should aim for the highest encoding possible for each text. WG2 points out that for the level 2 encoding (w-element with pos + lemma) they would like to remove markup such as highlighting in order to avoid conflicting hierarchies between the word-level elements and the mark up elements. In this way, the schemas would represent different information (not adding up information)._
-
-Disadvantage: 
-* Of course, a drawback of this approach would be that we need to take care of the consistency of each representational level (in case we need to do some corrections in one level all other level should also be corrected).
-_*IF* a level 1 text is made from a level 0 one, then it should replace it, so consistency should not be an issue (LB)_
 
 ### Versioning
 * GitHub provides versioning control for each editing step (adding data, changing data etc.) 
@@ -60,7 +34,6 @@ _*IF* a level 1 text is made from a level 0 one, then it should replace it, so c
 ### Release
 * Separately from the versioning control via GitHub, we will publish identified releases of ELTeC (including all sub-corpora) on Zenodo.
 * Each release will be published on Zenodo using a GitHub-Zenodo-Bridge.
-_Actually, all we need to do is register on Zenodo, and then do a release on Github: ZENODO will do the archiving automatically (LB)_ _Correct (CO)_
 * Each release will get a DOI in Zenodo for referencing purposes.
 * Zenodo provides a DOI for each version.
 * Zenodo provides a DOI for all versions together: “This DOI represents all versions, and will always resolve to the latest one”
@@ -105,13 +78,5 @@ Options:
 We can use a Major.Minor numbering system where a major revision means for example that substantial data is added, changes in the data model are made. (1.0 -> 2.0). A minor revision may indicate that we renamed or, corrected data (2.0 ->2.1).
 
 ### Open Questions
-3. How do we want to deal with texts where a language classification is not straightforward?
-* Publication place is a sometimes a problem: e.g. for Portuguese novels published in Brazil or Croatian novels published in Germany. 
-* Citizenship of the authors: We may pay attention towards authors who changed their citizenship (e.g. Hesse). If so, we may need to include citizenship into the metadata of the author? We would need to know very much of every author represented in ELTeC. This might be more difficult for less well-known authors. E.g.: Should we include Hesse’s novels in the German Language Collection of ELTeC or in the Swiss Language Collection? 
-* We may want to rely on the text's language not on publication place or author's citizenship in general. If a text is still problematic to be included in one or another language collection of ELTeC core, it will become a part of the ELTeC extension. 
-* Either way, we should be clear or consistent when deciding which texts will become member of which language collection.
-
-_I think the major concern here should be the language, i.e. whether Hesse used standard or Swiss German. This may not be easy to decide, but I think it should be up to the people who collect German and Swiss texts to judge this. I am afraid that we can hardly arrive at uniform criteria. By the way, most of the Czech 19th century writers were citizens of Austro-Hungarian Empire where a number of very different languages were used :) (Michal Kren)_
-
 4. For referencing purposes (e.g. on Zenodo), we should provide names of the corpus editors of ELTeC and annotators of ELTeC.
 * We do not need to create and update such a list: it can be automatically generated from the metadata supplied with each text or with the metadata for ELTeC as a corpus. 
