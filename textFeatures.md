@@ -13,9 +13,7 @@ its surroundings.
 
 At every level, every novel is represented by a &lt;TEI> element, containing a &lt;teiHeader> 
 and a &lt;text> element. 
-The structure of the TEI Header is the same for each level, 
-and is presented 
-[elsewhere](https://github.com/distantreading/WG1/wiki/teiHeaders)
+The structure of the TEI Header is the same for each level: for details see [this page](https://github.com/distantreading/WG1/wiki/teiHeaders)
 
 
 The following features are encoded in the same way in every ELTeC text, using the elements indicated:
@@ -58,5 +56,6 @@ start of the document:
 <?xml-model href="https://distantreading.github.io/Schema/eltec-1.rnc" type="application/relax-ng-compact-syntax"?>
 ```
 For full information about the TEI ODD from which the schemas are derived, see
-https://distantreading.github.io/encoding_scheme.html
+- https://distantreading.github.io/Schema/eltec-0.html (level 0)
+- https://distantreading.github.io/Schema/eltec-1.html (level 1)
 
