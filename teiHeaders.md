@@ -144,33 +144,40 @@ This encoding shows that the source of the ELTeC text is the digital facsimile p
 
 #### The profile description (&lt;profileDesc>)
 
-This must contain at least one &lt;textClass> element providing information about the classification of this text. If the text uses more than one language, it may also contain a &lt;langUsage> element.
+This must contain a &lt;langUsage> element detailing the language or languages used in the text, followed by a <textDesc> element providing information about the classification of this text.
 
-The &lt;textClass> element should contain one &lt;catRef element, and may also contain one or more &lt;keywords> element. The &lt;catRef> element must have a @target attribute specifying a series of classificatory codes. These codes are derived from the ELTeC selection criteria, and are listed here.
-Each &lt;keywords> element may contain one or more &lt;term> element describing some aspect of the text. At present the descriptive keywords may be freely chosen. All the terms in a given &lt;keywords> list should use the same language, which should be that of the text itself, unless otherwise specified by means of an @xml:lang attribute.
+The &lt;textDesc> element contains one of each of the following elements in the order indicated:
 
-If used, the &lt;langUsage> element should contain one or more &lt;language> element, one for each of the human languages used in the text. The @ident attribute of this element identifies the language using the ISO 639-2 code in the same way as the @xml:lang attribute. The @usage attribute may be used to indicate apprpoximately what percentage of the text uses this language. A brief description of the language may be given within the element.
+- &lt;authorGender>	specifies the sex of the author where this is known
+- &lt;canonicity>	indicates the degree to which the text has become part of a literary canon
+- &lt;size>	indicates the size group to which the text belongs
+- &lt;timeSlot>	specifies the time period during which the work was first published
+
+These elements are used to encode the selection criteria applicable to the current text. They are specific to the ELTeC project, and are therefore taken from the ELTeC namespace (http://distantreading.net/eltec/ns) rather than the TEI namespace.
+
+The &lt;langUsage> element should contain one or more &lt;language> element, one for each of the human languages used in the text. The @ident attribute of this element identifies the language using the ISO 639-2 code in the same way as the @xml:lang attribute. The @usage attribute may be used to indicate approximately what percentage of the text uses this language, or otherwise qualify it by means of a brief description.
+
+The &lt;textDesc> element contains four elements defining the selection criteria applicable to this text. These are specific to ELTeC and are therefore defined in the ELTeC namespace.
 
 Here is an imaginary Italian example:
+
 ```
-<profileDesc>
-  <langUsage>
-     <language ident="en" usage="10">citazioni inglesi</language>
-     <language ident="de" usage="10">citazioni tedeschi</language>
-  </langUsage>
-  <textClass>
-     <catRef target="#authorM #canon1 #period5 #size2"/>
-     <keywords xml:lang="en">
-     	 <term>historical romance</term>
-	 <term>multilingual</term>
-     </keywords>
-     <keywords>
-       <term>romanzo storico</term>
-       <term>plurilingue</term>
-     </keywords>
-   </textClass>
+<profileDesc    xmlns:e="http://distantreading.net/eltec/ns">
+<langUsage>   
+<language ident="it" usage="80"/>   
+<language ident="en" usage="10">citazioni inglesi</language>   
+<language ident="de" usage="10">citazioni tedeschi</language>  
+</langUsage>  
+<textDesc>   
+<e:authorGender key="M"/>   
+<e:canonicity key="low"/>   
+<e:size key="large"/>   
+<e:timeSlot key="T3"/>  
+</textDesc> 
 </profileDesc>
 ```
+
+This text is mostly in Italian, but approximately a tenth of it is taken up with quotations in English, and another tenth with quotations in German. Its description indicates that it has a male author, is of low canonicity (i.e. has not been republished after its original publication time slot), contains more than 200,000 words, and was first published between 1880 and 1899.
 
 #### The revision description (&lt;revisionDesc>)
 
