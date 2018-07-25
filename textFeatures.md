@@ -50,17 +50,17 @@ The following textual features are treated differently by ELTeC texts of differi
 |Quotation, display block, epigraph etc.|	&lt;p> (or series of &lt;l>)	|&lt;quote> containing one or more &lt;p> or &lt;l>|	?|
 |Editorial correction|	unmarked|&lt;corr>|use wherever encoded text differs from printed original.|
 
-Current versions of the ELTeC schema in RELAX NG (compact syntax) are available from the following
+Current versions of the ELTeC schema in RELAX NG  are available from the following
 addresses:
 
-- https://distantreading.github.io/Schema/eltec-0.rnc (level 0)
-- https://distantreading.github.io/Schema/eltec-1.rnc (level 1)
+- https://distantreading.github.io/Schema/eltec-0.rng (level 0)
+- https://distantreading.github.io/Schema/eltec-1.rng (level 1)
 
 To check whether a text is valid against an ELTeC schema in oXygen, insert a PI like the following at the
 start of the document:
 
 ```
-<?xml-model href="https://distantreading.github.io/Schema/eltec-1.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="https://distantreading.github.io/Schema/eltec-1.rng" ?>
 ```
 For full information about the TEI ODD from which the schemas are derived, see
 - https://distantreading.github.io/Schema/eltec-0.html (level 0)
