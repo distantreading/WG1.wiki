@@ -83,7 +83,8 @@ Here is a simple example, for a German text :
 This must supply :
 
 - one or more &lt;measure> elements, indicating the size of the text. The size must be given as
-numeric content, and the type of measurement must be either words or pages, as indicated by the
+numeric content, and the type of measurement must be one of words, pages, or
+vols as indicated by the
 @unit attribute.
 
 Here is a simple example, for a French text :
@@ -92,6 +93,7 @@ Here is a simple example, for a French text :
 <extent>
 <measure unit="words">12 000</measure>
 <measure unit="pages">256</measure>
+<measure unit="vols">3</measure>
 </extent>
 ```
 
@@ -119,7 +121,7 @@ of the following standard TEI bibliographic elements:
 
 - &lt;author>, &lt;title>, &lt;pubPlace>, &lt;publisher>, &lt;date>
 - &lt;idno> may be used if the source text has a standard identifier such as an ISBN or library shelf mark
-- &lt;relatedItem> may be used to provide a bibliographic description of an intermediate source
+- &lt;relatedItem> may be used to provide a nested bibliographic description of an intermediate source
 - &lt;ref> may be used to supply a URI if the source used is online
 
 Here is a French example:
@@ -181,7 +183,7 @@ This text is mostly in Italian, but approximately a tenth of it is taken up with
 
 #### The revision description (&lt;revisionDesc>)
 
-This contains at least one &lt;change> element, documenting significant revisions or versions of the asspociated text. Each change element has a @when attribute which gives the date of the change in  W3C format (YYYY-MM-DD) and the change elements are given in chronological order, most recent first. The content of the element should be a brief sentence indicating what was done and who was responsible for doing it, using the language of the text.
+This contains at least one &lt;change> element, documenting significant revisions or versions of the associated text. Each change element has a @when attribute which gives the date of the change in  W3C format (YYYY-MM-DD) and the change elements are given in chronological order, most recent first. The content of the element should be a brief sentence indicating what was done and who was responsible for doing it, using the language of the text.
 
  
 Here is an example from a Spanish text:

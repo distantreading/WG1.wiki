@@ -13,6 +13,13 @@ its surroundings.
 
 At every level, every novel is represented by a &lt;TEI> element, containing a &lt;teiHeader> 
 and a &lt;text> element. 
+
+Every text has a unique identifier comprising 3 uppercase letters
+and four digits, e.g. ENG1234. This identifier must be supplied
+as the value of an xml:id attribute on the root &lt;TEI> element.
+The primary language of the text must also be specified, using
+the xml:lang attribute on the same element.
+
 The structure of the TEI Header is the same for each level: for details see [this page](https://github.com/distantreading/WG1/wiki/teiHeaders)
 
 
