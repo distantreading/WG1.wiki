@@ -26,6 +26,8 @@ iii.level1: richer TEI Encoding
 
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
 
+**Please note: If the repository is still empty and does not contain any such folders, you can simply create such a folder (Orig, level1, level2).**
+
 Each schema will be stored in a Schema repository. 
 
 ### Versioning
