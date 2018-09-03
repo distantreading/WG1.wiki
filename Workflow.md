@@ -2,7 +2,7 @@ First Draft / open for discussion!
 
 ## 0. Contribution
 1. Contact persons for contributions are Christof, Lou, Borja and Carolin.
-1. Invitation to the language collection repository 
+1. Invitation to the language collection repository: Please contact us briefly to which language you would like to contribute texts. We will give your Github account write access to this repository!
 
 ## 1. Text selection
 For a description of the selection criteria of _ELTeC core_ see [here](https://distantreading.github.io/sampling_proposal.html).
