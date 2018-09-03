@@ -63,7 +63,7 @@ Coordinate with the Encoding Support Team: Lou (tba), Carolin (carolin.odebrecht
 
 Upload your text to the appropriate folder in the language repository on GitHub: [https://github.com/COST-ELTeC](https://github.com/COST-ELTeC).  
 
-Writing access to the repository is required for this! If you do not have writing access to the langauge repository to which you would like to contribute, please contact Lou, Borja or Carolin. 
+Writing access to the repository is required for this! If you do not have writing access to the language repository to which you would like to contribute, please contact Lou, Borja or Carolin. 
 
 [See for further instructions for data, schemata and folders](https://github.com/distantreading/WG1/wiki/Versioning-Guidelines-for-ELTeC#sub-corpora-for-language-collection). 
 
