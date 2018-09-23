@@ -45,7 +45,7 @@ The following textual features are treated differently by ELTeC texts of differi
 |Table of contents, errata list, other liminal matter|	omitted	|&lt;gap>	|use @type to specify what has been omitted|
 |Mid-chapter structural marker|	ignored	|&lt;milestone/>	|use @unit and @rend to describe format|
 |Authorial footnote|omitted	|&lt;note> and &lt;ref> |transcribe note text within a &lt;note> within &lt;div type="notes"> inside &lt;back>; mark point of attachment with &lt;ref> in text;	use @target of &lt;ref> to point to &lt;note> (see example)|
-|Font change|&lt;hi> (no attributes)	|If possible, replace &lt;hi> with &lt;foreign>, &lt;title>, or&lt;emph> as appropriate	|may also use @rend attribute with values ul ro sc it (tbc)| 
+|Font change|&lt;hi> (no attributes)	|If possible, replace &lt;hi> with &lt;foreign>, &lt;title>, &lt;label> or &lt;emph> as appropriate	|may also use @rend attribute with values ul ro sc it (tbc)| 
 |Graphic	|omitted	|&lt;gap type="graphic">	|use @desc to describe the content of the graphic|
 |Quotation, display block, epigraph etc.|	&lt;p> (or series of &lt;l>)	|&lt;quote> containing one or more &lt;p> or &lt;l>|	?|
 |Editorial correction|	unmarked|&lt;corr>|use wherever encoded text differs from printed original.|
