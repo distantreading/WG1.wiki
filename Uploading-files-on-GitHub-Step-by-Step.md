@@ -22,6 +22,6 @@ This little guide shows how to upload files in the GitHub interface.
 
 # Step3 Uploading files 
 
-* Select the folder that corresponds to the encoding level of your text.
-* In the following example it is level0:
+* **Select the folder that corresponds to the encoding level of your text. **
+* **In the following example it is level0. Upload the TEI file, add a commit message and commit your changes.**
 ![](https://github.com/distantreading/WG1/blob/master/media4wiki/step6.PNG)
