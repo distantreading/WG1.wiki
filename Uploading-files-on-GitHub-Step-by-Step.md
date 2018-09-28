@@ -20,5 +20,8 @@ This little guide shows how to upload files in the GitHub interface.
 ![](https://github.com/distantreading/WG1/blob/master/media4wiki/step4.PNG)
 
 
-# Step4 Uploading files 
+# Step3 Uploading files 
 
+* Select the folder that corresponds to the encoding level of your text.
+* In the following example it is level0:
+![](https://github.com/distantreading/WG1/blob/master/media4wiki/step6.PNG)
