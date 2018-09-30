@@ -3,7 +3,7 @@ This little guide shows how to upload files in the GitHub interface.
 # Step1 
 
 * **Go to https://github.com/COST-ELTeC**
-* Sign in with your GitHub Account (If you do not yet have editing rights for ELTeC, please contact Borja!)
+* Sign in with your GitHub Account. If you do not yet have editing rights for ELTeC (Contributors Team), please contact Borja!
 * The page looks like the following if you are logged in with your account:
 
 ![](https://github.com/distantreading/WG1/blob/master/media4wiki/step2.PNG)
@@ -22,6 +22,8 @@ This little guide shows how to upload files in the GitHub interface.
 
 # Step3 Uploading files 
 
-* **Select the folder that corresponds to the encoding level of your text. **
-* **In the following example it is level0. Upload the TEI file, add a commit message and commit your changes.**
+* **Select the folder that corresponds to the encoding level of your text. In the following example it is level0.**
+![](https://github.com/distantreading/WG1/blob/master/media4wiki/step7.PNG)
+
+* **. Upload the TEI file, add a commit message and commit your changes.**
 ![](https://github.com/distantreading/WG1/blob/master/media4wiki/step6.PNG)
