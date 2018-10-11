@@ -2,7 +2,7 @@ First Draft / open for discussion!
 
 ## 0. Contribution
 1. Contact persons for contributions are Christof, Lou, Borja and Carolin.
-1. Invitation to the language collection repository 
+1. Invitation to the language collection repository: **Please contact us briefly to which language(s) you would like to contribute texts. We will give your Github account write access to this repository or these repositories!**
 
 ## 1. Text selection
 For a description of the selection criteria of _ELTeC core_ see [here](https://distantreading.github.io/sampling_proposal.html).
@@ -13,7 +13,7 @@ For a description of the selection criteria of _ELTeC core_ see [here](https://d
 1. Check whether the license of the text candidate is compatible with the license ELTeC requires (https://github.com/distantreading/WG1/wiki/Versioning-Guidelines-for-ELTeC#licence).
 1. Upload your original data into the **Orig** folder of the **language collection repository** (https://github.com/COST-ELTeC).
 
-Note: You may need to get access to the repository. Please contact: tba.
+Note: You may need to get access to the repository. Please contact: Lou,  Borja, or Carolin.
 
 Note: If your text doesn't fulfill the criteria, it could be integrated in _ELTeC extension_. Contact support team.
 
@@ -59,7 +59,20 @@ Support/help: For a workshop introduction to TEI and ELTeC encoding [here](https
 
 Coordinate with the Encoding Support Team: Lou (tba), Carolin (carolin.odebrecht@hu-berlin.de).
 
-## 3.	Publication
+## 3. Uploading Data
+
+Upload your text to the appropriate folder in the language repository on GitHub: [https://github.com/COST-ELTeC](https://github.com/COST-ELTeC).  
+
+**Writing access to the repository is required for this!** If you do not have writing access to the language repository to which you would like to contribute, please contact Lou, Borja or Carolin. 
+
+If you haven't worked with Github yet, [here](https://guides.github.com/activities/hello-world/) is a short tutorial: If you have further questions about our workflow, please contact Lou, Borja and Carolin.
+
+[See for further instructions for data, schemata and folders](https://github.com/distantreading/WG1/wiki/Versioning-Guidelines-for-ELTeC#sub-corpora-for-language-collection). 
+
+
+
+
+## 4.	Publication
 
 For an overview of versioning guidelines and publication strategy of ELTeC see [here](https://github.com/distantreading/WG1/wiki/Versioning-Guidelines-for-ELTeC)
 

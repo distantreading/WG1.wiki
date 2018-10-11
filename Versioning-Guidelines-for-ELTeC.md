@@ -12,7 +12,7 @@ provided by a teiHeader in each text.
 ### Sub-corpora for Language Collection
 * A language collection is defined as a set of 100 novels in a certain language. 
 * Each text of a language collection gets a unique ID with a two-letter ISO language reference, e.g., “eng001”, “deu001”. (https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes)
-* Each language collection will be stored, changed and updated in a repository, e.g., “ELTeC-deu”, “ELTeC-eng” etc. Additional to the languages proposed in the MoU of the Action, ELTeC can contain also language collections for texts of different cultural contexts and language variants in Europe, e.g. Swiss German, Catalan. The name of the repositories will be for example ELTeC-deu, ELTeC-gsw, ELTeC-spa, ELTeC-cat using the ISO 639-2 codes (which contain more language than the ISO 639-1 codes.)
+* Each language collection will be stored, changed and updated in a repository, e.g., “ELTeC-deu”, “ELTeC-eng” etc. Additional to the languages proposed in the MoU of the Action, ELTeC can contain also language collections for texts of different cultural contexts and language variants in Europe, e.g. Swiss German, Catalan. The name of the repositories will be for example ELTeC-deu, ELTeC-gsw, ELTeC-spa, ELTeC-cat using the ISO 639-2 codes (which contain more languages than the ISO 639-1 codes.)
 
 * *For selection guidelines see [here](https://distantreading.github.io/sampling_proposal.html)**
 
@@ -25,6 +25,8 @@ ii. level0: basic TEI Encoding
 iii.level1: richer TEI Encoding
 
 iv. level2: richer TEI Encoding with tokenization and linguistic annotation
+
+**Please note: If the repository is still empty and does not contain any such folders, you can simply create such a folder (Orig, level1, level2).**
 
 Each schema will be stored in a Schema repository. 
 
