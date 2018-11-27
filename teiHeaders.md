@@ -1,3 +1,5 @@
+# The ELTeC Header
+
 Every ELTeC text includes a TEI Header supplying metadata to describe it. There is also a TEI Header
 for the whole collection, which has additional information common to all the texts. This page
 lists the header components which should be supplied for every text, indicating briefly specific
@@ -201,19 +203,21 @@ The &lt;textDesc> element contains four elements defining the selection criteria
 
 The following table shows the mapping between word count and values for the `&lt;size>` @key:
 
-word count|code|
-10,000 - 50,000| short|
-50,001 - 100,000| medium|
-over 100,000|long|
+|word count|code|
+|--|--|
+|10,000 - 50,000| short|
+|50,001 - 100,000| medium|
+|over 100,000|long|
 
 The following table shows the mapping between date of first publication and times slot 
 as given by the `&lt;timeSlot>` @key: 
 
-publication year|code|
-1840-1859|T1|
-1860-1879|T2|
-1880-1899|T3|
-1900-1920|T4|
+|Year first published|code|
+|--|--|
+|1840-1859|T1|
+|1860-1879|T2|
+|1880-1899|T3|
+|1900-1920|T4|
 
 Note that we have one extra year in slot T4. 
 
@@ -238,7 +242,7 @@ Here is an imaginary Italian example:
 </profileDesc>
 ```
 
-This text is mostly in Italian, but approximately a tenth of it is taken up with quotations in English, and another tenth with quotations in German. Its description indicates that it has a male author, is of low canonicity (i.e. has not been republished after its original publication time slot), contains more than 200,000 words, and was first published between 1880 and 1899.
+This text is mostly in Italian, but approximately a tenth of it is taken up with quotations in English, and another tenth with quotations in German. Its description indicates that it has a male author, is of low canonicity (i.e. has not been republished after its original publication time slot), contains more than 100,000 words, and was first published between 1880 and 1899.
 
 #### The revision description (&lt;revisionDesc>)
 
