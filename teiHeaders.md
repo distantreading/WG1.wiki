@@ -199,6 +199,27 @@ The &lt;langUsage> element should contain one or more &lt;language> element, one
 
 The &lt;textDesc> element contains four elements defining the selection criteria applicable to this text. These are specific to ELTeC and are therefore defined in the ELTeC namespace.
 
+The following table shows the mapping between word count and values for the `&lt;size>` @key:
+
+word count|code|
+10,000 - 50,000| short|
+50,001 - 100,000| medium|
+over 100,000|long|
+
+The following table shows the mapping between date of first publication and times slot 
+as given by the `&lt;timeSlot>` @key: 
+
+publication year|code|
+1840-1859|T1|
+1860-1879|T2|
+1880-1899|T3|
+1900-1920|T4|
+
+Note that we have one extra year in slot T4. 
+
+The codes for `&lt;canonicity>` are high, medium, low; their 
+correspondence with other metadata has yet to be decided.
+
 Here is an imaginary Italian example:
 
 ```
