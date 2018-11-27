@@ -8,7 +8,7 @@ usage rules.
 Here is the basic template for an individual ELTeC header:
 
 ```
-<teiHeader type="novelHeader">
+<teiHeader>
   <fileDesc>
     <titleStmt>
         <title><!-- title of work --></title>
@@ -23,7 +23,7 @@ Here is the basic template for an individual ELTeC header:
     </publicationStmt>
     <sourceDesc>
      <bibl>
-        <!-- bibliographic description of the printed source -->
+        <!-- bibliographic description of the source from which it was derived -->
      </bibl>
     </sourceDesc>
 </fileDesc>
@@ -36,7 +36,7 @@ Here is the basic template for an individual ELTeC header:
 </teiHeader>
 ```
 
-Each of the TEI elements shown above should be provided and used as described below.  The ELTeC schemas will reject as invalid a
+Each of the TEI elements shown above must be provided and used as described below.  The ELTeC schemas will reject as invalid a
 document in which these conventions are not followed. 
 
 The natural language used for text in the Header should be that of the language collection to which
@@ -68,13 +68,27 @@ Here is a simple example, for a German text :
 <titleStmt>
        <title>Auf zwei Planeten : edizion ELTeC</title>
        <title xml:lang="en">Two planets</title>
-       <author>Laßwitz, Kurd(1848-1910)</author>
+       <author>Laßwitz, Kurd (1848-1910)</author>
        <respStmt>
           <resp>editor</resp>
           <name>Alexander Geyken</name>
        </respStmt>
 </titleStmt>
 ```
+
+The &lt;title> and &lt;author> elements may also supply a link to a standard authority file such as VIAF, using their @ref attribute, as in the following (French) example.
+
+```
+<titleStmt>
+        <title ref="viaf:287900644">Numa Roumestan : Mœurs Parisiennes : édition ELTeC</title>
+        <author ref="viaf:4928621">Daudet, Alphonse (1840-1897)</author>
+        <respStmt>
+          <resp>principal</resp>
+          <name>Christof Schöch</name>
+        </respStmt>
+</titleStmt>
+```
+
 
 
 
