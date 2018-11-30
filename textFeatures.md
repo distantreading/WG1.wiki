@@ -45,7 +45,7 @@ The following textual features are treated differently by ELTeC texts of differi
 |Mid-chapter structural marker|	ignored	|&lt;milestone/>	|use @unit and @rend to describe format|
 |Authorial footnote|omitted	|&lt;note> and &lt;ref> |transcribe note text within a &lt;note> within &lt;div type="notes"> inside &lt;back>; mark point of attachment with &lt;ref> in text;	use @target of &lt;ref> to point to &lt;note> (see example)|
 |Font change|&lt;hi> (no attributes)	|If possible, replace &lt;hi> with &lt;foreign>, &lt;title>, or&lt;emph> as appropriate	|may also use @rend attribute with values ul ro sc it (tbc)| 
-|Graphic	|omitted	|&lt;gap unit="graphic">	|optionally add a comment to describe the content of the graphic|
+|Graphic	|omitted	|&lt;gap unit="graphic"/>	|optionally add a comment to describe the content of the graphic|
 |Quotation, display block, epigraph etc.|	&lt;p> (or series of &lt;l>)	|&lt;quote> containing one or more &lt;p> or &lt;l>|	note that  &lt;lg> is not available|
 |Editorial correction|	unmarked|&lt;corr>|use wherever encoded text differs from printed original.|
 
