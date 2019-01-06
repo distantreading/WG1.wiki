@@ -35,5 +35,3 @@ for example, it’s easy to distinguish such categories as “silver-fork” or 
 but we do recommend that you aim for as much diversity as possible in the genres present in your corpus. 
 In other words, when selecting according to the criteria defined above, if you already have two or three
 titles which could all plausibly be described as (say) “dystopian fantasy”, don't add any more of them!
-
-Lou Burnard, 
