@@ -6,7 +6,7 @@ annotations you can expect to be provided by an encoded text at each such level.
 
 In this table, *omitted* means the textual feature is either silently suppressed or commented out 
 in the encoded version;
-&lt;gap> means that the presence of the feature is marked  by an empty &lt;gap> element but 
+&lt;gap/> means that the presence of the feature is marked  by an empty &lt;gap> element but 
 any associated text content is suppressed; *unmarked* means that the text concerned is retained but no markup distinguishes it from
 its surroundings.
 
@@ -41,7 +41,7 @@ The following textual features are treated differently by ELTeC texts of differi
 | Textual Feature |Level 0 Encoding  | Level 1 Encoding | Notes
 |--|--|--|--|
 | Title page |omitted  | &lt;div type="titlePage"&gt; within &lt;front>|components are encoded as &lt;p>|
-|Table of contents, errata list, other liminal matter|	omitted	|&lt;gap>	|use @unit and @extent to specify what has been omitted|
+|Table of contents, errata list, other liminal matter|	omitted	|&lt;gap/>	|use @unit and @extent to specify what has been omitted|
 |Mid-chapter structural marker|	ignored	|&lt;milestone/>	|use @unit and @rend to describe format|
 |Authorial footnote|omitted	|&lt;note> and &lt;ref> |transcribe note text within a &lt;note> within &lt;div type="notes"> inside &lt;back>; mark point of attachment with &lt;ref> in text;	use @target of &lt;ref> to point to &lt;note> (see example)|
 |Font change|&lt;hi> (no attributes)	|If possible, replace &lt;hi> with &lt;foreign>, &lt;title>, or&lt;emph> as appropriate	|may also use @rend attribute with values ul ro sc it (tbc)| 
