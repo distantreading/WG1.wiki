@@ -12,6 +12,8 @@
 
 [[Versioning-Guidelines-for-ELTeC]] Draft for defining our versioning guidelines. 
 
+[[Filenames and identifiers]]: A proposal
+
 Please feel free to add ideas and discussion notes
 
 [[Call-for-Contributions]] What texts can you contribute?
