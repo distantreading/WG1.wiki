@@ -2,11 +2,14 @@
 
 This is a brief set of suggestions about how you could go about selecting titles for ELTeC in such a way as to satisfy the sampling criteria defined for the project. You don’t need a great deal of literary or historical expertise to do this, since the important criteria are for the most part self-evident.
 
-1. I recommend starting from a list of all candidate texts. What counts as a “candidate text” is up to you. If a standard bibliography or a national library collection exists, use it to extract relevant titles, along with bibliographic information about them. A candidate text
+1. First, you will need to make a list of all candidate texts. What counts as a “candidate text” is up to you, but the project design guidelines say that the ELTeC should contain only titles which 
 
-    - is a continuous prose fiction of more than 10,000 words
-    - was first published in book form between 1840 and 1920
-    - is not a translation of some other publication
+    - are continuous prose fictions of more than 10,000 words
+    - were first published in book form between 1840 and 1920
+    - are not translated from some other language
+
+If a standard bibliography or a national library collection exists, you could use it to extract relevant titles, along with bibliographic information about them.
+
 2. If a pre-existing reliable digital version of a title exists, this is a strong incentive to
 include it in the list, but it should not be a criterion for selecting it.  
 
