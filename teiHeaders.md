@@ -108,7 +108,7 @@ Here is a simple example, for a French text :
 
 ```
 <extent>
-<measure unit="words">12 000</measure>
+<measure unit="words">12000</measure>
 <measure unit="pages">256</measure>
 <measure unit="vols">3</measure>
 </extent>
@@ -252,15 +252,15 @@ This contains at least one &lt;change> element, documenting significant revision
 Here is an example from a Spanish text:
 ```
 <revisionDesc> 
-  <change when="20180427">Revisión en formato ELTeC: Lou Burnard</change> 
-  <change when="20011004">Supervisión del texto : Marisa Payá (Supervisora)</change> 
-  <change when="20011004">Revisión del formato : Josefina Carrión (Supervisora)</change> 
-  <change when="20011127">Etiquetado del texto en XML-TEI : Ana López Díaz (Correctora)</change><change when="20040630">Revisión del etiquetado : Mari Carmen Jerez Gaona (Correctora)</change> 
+  <change when="2018-04-27">Revisión en formato ELTeC: Lou Burnard</change> 
+  <change when="2001-10-04">Supervisión del texto : Marisa Payá (Supervisora)</change> 
+  <change when="2001-10-04">Revisión del formato : Josefina Carrión (Supervisora)</change> 
+  <change when="2001-11-27">Etiquetado del texto en XML-TEI : Ana López Díaz (Correctora)</change><change when="2004-06-30">Revisión del etiquetado : Mari Carmen Jerez Gaona (Correctora)</change> 
 </revisionDesc> 
 
 ```
-The `@when` attribute must be supplied and must contain a date in any of the W3C approved date formats, e.g.
-`YYYY-MM-DD`, `YYYYMMDD`, `YYYY` etc. 
+The `@when` attribute must be supplied and may contain a date in any of the W3C approved date formats, e.g.
+`YYYY-MM-DD`, `YYYYMMDD`, `YYYY` etc. For consistency, the first is recommended.
 
 The content of the &lt;change> element may be given in any form considered appropriate. Proper
 mes may optionally be tagged using the &lt;name> element, but this is not currently mandatory.
