@@ -1,11 +1,8 @@
 # The ELTeC Header
 
-Every ELTeC text includes a TEI Header supplying metadata to describe it. There is also a TEI Header
-for the whole collection, which has additional information common to all the texts. This page
-lists the header components which should be supplied for every text, indicating briefly specific
-usage rules. 
+Every ELTeC text includes a TEI header supplying metadata to describe it. There is also a TEI header for the whole collection, which has additional information common to all the texts. Each encoding level has the same TEI header structure. 
 
-## This is a discussion draft! It may change!
+## Explanation and examples - This is a discussion draft! It may change!
 
 Here is the basic template for an individual ELTeC header:
 
@@ -21,6 +18,9 @@ Here is the basic template for an individual ELTeC header:
              <!-- size of the text, in pages and words -->
      </extent>
      <publicationStmt>
+         <availability>
+         <!-- standard text about the licence -->     
+         </availability>
          <!-- standard text about status as part of ELTeC -->
     </publicationStmt>
     <sourceDesc>
@@ -38,12 +38,9 @@ Here is the basic template for an individual ELTeC header:
 </teiHeader>
 ```
 
-Each of the TEI elements shown above must be provided and used as described below.  The ELTeC schemas will reject as invalid a
-document in which these conventions are not followed. 
+Each of the TEI elements shown above must be provided and used as described below.  The ELTeC schemas will reject as invalid a document in which these conventions are not followed. 
 
-The natural language used for text in the Header should be that of the language collection to which
-the text belongs, e.g. French if the text is in French. The attribute @xml:lang may be supplied on
-any element to indicate its content is in some other language where necessary.
+The natural language used for text in the Header should be that of the language collection to which the text belongs, e.g. French if the text is in French. The attribute @xml:lang may be supplied on any element to indicate its content is in some other language where necessary.
 
 ### The file description (&lt;fileDesc>)
 
@@ -61,25 +58,30 @@ The author name should be that under which the author is conventionally catalogu
 that found on the title page. 
 
 - at least one &lt;respStmt> element containing one or more &lt;name> elements and one or more
-&lt;resp> elements indicating the person/s responsible for producing the ELTeC edition, and the
-nature of their responsibility respectively.
+&lt;resp> elements indicating the person/s responsible for producing the ELTeC edition, and the nature of their responsibility respectively. If needed add more than one &lt;respStmt>.
 
-Here is a simple example, for a German text :
+Here is a simple example, for a Portuguese text :
 
 ```
-<titleStmt>
-       <title>Auf zwei Planeten : edizion ELTeC</title>
-       <title xml:lang="en">Two planets</title>
-       <author>Laßwitz, Kurd (1848-1910)</author>
-       <respStmt>
-          <resp>editor</resp>
-          <name>Alexander Geyken</name>
+     <titleStmt>
+        <title>Sacrificada</title>
+        <author>Castro Osório, Ana de (1839-1871)</author>
+        <respStmt>
+           <resp>Original HTML capture</resp>
+       <name>Pedro Saborano</name>
        </respStmt>
-</titleStmt>
+       <respStmt>
+         <resp>ELTeC encoding</resp>
+         <name>Diana Santos</name>
+      </respStmt>
+   </titleStmt>
+
 ```
 
-The &lt;title> and &lt;author> elements may also supply a link to a standard authority 
-file such as VIAF, using the @ref attribute, as in the following (French) example.
+                                 
+
+
+The &lt;title> and &lt;author> elements may also supply a link to a standard authority file such as VIAF, using the @ref attribute, as in the following (French) example.
 
 ```
 <titleStmt>
@@ -120,23 +122,26 @@ the relevant &lt;measure> element should be absent.
 
 #### The publication statement (&lt;publicationStmt>)
 
-This should contain a single &lt;p> element containing a fixed phrase such as "Incorporated into the
-ELTeC on " (or its equivalent in the appropriate language), followed by a date, tagged with the
-&lt;date> element.
+This should contain a single &lt;p> element containing a fixed phrase such as "Incorporated into the ELTeC on " (or its equivalent in the appropriate language), followed by a date, tagged with the &lt;date> element. The publication statement includes the element &lt;availability>. &lt;availability> provides the reference to the licence used for all novels in ELTeC, which is CC-BY 4. 
 
 Here is a simple example, for an English text :
 
 ```
 <publicationStmt>
-   <p>Incorporated into the ELTeC <date>2018-02-12</date></p>
+    <availability>
+        <licence
+            target="https://creativecommons.org/licenses/by/4.0/">
+            <p>The TEI mark up is licenced with Creative Commons
+                Attribution (CC-BY 4.0).</p>
+        </licence>
+    </availability>
+    <p>Published as part of ELTeC <date>2019-01-04</date></p>
 </publicationStmt>
 ```
 
 #### The source description (&lt;sourceDesc>)
 
-This must contain at least one &lt;bibl> element containing a bibliographic description of the
-source text from which the ELTeC version has been derived. This description might include any or all
-of the following standard TEI bibliographic elements:
+This must contain at least one &lt;bibl> element containing a bibliographic description of first edition of a text from which the ELTeC version has been derived. This description might include any or all of the following standard TEI bibliographic elements:
 
 - &lt;author>, &lt;title>, &lt;pubPlace>, &lt;publisher>, &lt;date>
 - &lt;idno> may be used if the source text has a standard identifier such as an ISBN or library shelf mark
@@ -161,24 +166,15 @@ Here is a French example:
 </bibl>
 </sourceDesc>
 ```
-This encoding shows that the immediate source of the ELTeC text is the digital facsimile provided 
-under the title and ARK identifier indicated, and that that digital text is itself related 
-to a print edition, published in Paris in 1886.
+This encoding shows that the immediate source of the ELTeC text is the digital facsimile provided  under the title and ARK identifier indicated, and that that digital text is itself related  to a print edition, published in Paris in 1886.
 
-The @type attribute indicates the status of the item described by each &lt;bibl>. The following values
-are envisaged:
-- `source` : the ELTeC edition was created by editing the item described, for example by removing non
-ELTeC tags, correcting transcription errors etc.
-- `copyText` : the item described is the original print source edition which the encoding is intended 
-to represent, usually corresponding with its first complete publication in book form. 
-- `firstEdition` : the item described is the first complete print source edition published in the 
-author's lifetime. This is used only in the case where the `copyText` edition is  a 
-(relatively) modern print source edition.
+The @type attribute indicates the status of the item described by each &lt;bibl>. The following values are envisaged:
 
-In most cases, only the first and second values will be used. The third may be used additionally if the ELTeC edition
-is not derived from or checked against the first authorial edition. 
+- `firstEdition`: describes the first complete print source edition published in the author's lifetime
+- `printEdition`: describes a print source edition used as the source of the encoding which is not the first edition
+- `digitalSource`: describes a digital edition used as the source of the encoding, which may be derived from the first or another print edition
 
-At least one `&lt;bibl type='copyText'>` must be present, and it must contain a 
+At least one `<bibl type="firstEdition">` must be present, and it must contain a 
 &lt;date> element.
 
 
@@ -189,10 +185,10 @@ followed by a <textDesc> element providing information about the classification 
 
 The &lt;textDesc> element contains one of each of the following elements in the order indicated:
 
-- &lt;authorGender>	specifies the sex of the author where this is known
-- &lt;canonicity>	indicates the degree to which the text has become part of a literary canon
-- &lt;size>	indicates the size group to which the text belongs
-- &lt;timeSlot>	specifies the time period during which the work was first published
+- `<authorGender>`	specifies the sex of the author where this is known
+- `<canonicity>`	indicates the degree to which the text has become part of a literary canon
+- `<size>`	indicates the size group to which the text belongs
+- `<timeSlot>`	specifies the time period during which the work was first published
 
 These elements are used to encode the selection criteria applicable to the current text. They are specific to the ELTeC project, and are therefore taken from the ELTeC namespace (http://distant-reading.net/eltec/ns) 
 rather than the TEI namespace.
@@ -201,7 +197,16 @@ The &lt;langUsage> element should contain one or more &lt;language> element, one
 
 The &lt;textDesc> element contains four elements defining the selection criteria applicable to this text. These are specific to ELTeC and are therefore defined in the ELTeC namespace.
 
-The following table shows the mapping between word count and values for the `&lt;size>` @key:
+The following table shows the possible values for the `<authorGender>`
+
+|cat|description|
+|--|--|
+|F|female|
+|M|male|
+|U|author sex unknown|
+|X|author sex mixed|
+
+The following table shows the mapping between word count and values for the `<size>` @key:
 
 |word count|code|
 |--|--|
@@ -210,7 +215,7 @@ The following table shows the mapping between word count and values for the `&lt
 |over 100,000|long|
 
 The following table shows the mapping between date of first publication and times slot 
-as given by the `&lt;timeSlot>` @key: 
+as given by the `<timeSlot>` @key: 
 
 |Year first published|code|
 |--|--|
@@ -221,28 +226,26 @@ as given by the `&lt;timeSlot>` @key:
 
 Note that we have one extra year in slot T4. 
 
-The codes for `&lt;canonicity>` are high, medium, low; their 
+The codes for `<canonicity>` are high, medium, low; their 
 correspondence with other metadata has yet to be decided.
 
-Here is an imaginary Italian example:
+Here is an French example:
 
 ```
-<profileDesc xmlns:e="http://distant-reading.net/eltec/ns">
-<langUsage>   
-<language ident="it" usage="80"/>   
-<language ident="en" usage="10">citazioni inglesi</language>   
-<language ident="de" usage="10">citazioni tedeschi</language>  
-</langUsage>  
-<textDesc>   
-<e:authorGender key="M"/>   
-<e:canonicity key="low"/>   
-<e:size key="large"/>   
-<e:timeSlot key="T3"/>  
-</textDesc> 
-</profileDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fra">French</language>
+      </langUsage>
+      <textDesc>
+        <authorGender xmlns="http://distantreading.net/eltec/ns" key="M"></authorGender>
+        <size xmlns="http://distantreading.net/eltec/ns" key="medium"></size>
+        <canonicity xmlns="http://distantreading.net/eltec/ns" key="medium"></canonicity>
+        <timeSlot xmlns="http://distantreading.net/eltec/ns" key="T1"></timeSlot>
+      </textDesc>
+    </profileDesc>
 ```
 
-This text is mostly in Italian, but approximately a tenth of it is taken up with quotations in English, and another tenth with quotations in German. Its description indicates that it has a male author, is of low canonicity (i.e. has not been republished after its original publication time slot), contains more than 100,000 words, and was first published between 1880 and 1899.
+This example describes the profil of the French novel including the language and                                 the balancing criteria gender of the author (M for male), size (medium for containing 50,001 - 100,000 words), time solt (T1 for first published between 1840-1859) and reprint count (tba)
 
 #### The revision description (&lt;revisionDesc>)
 
@@ -265,4 +268,6 @@ The `@when` attribute must be supplied and may contain a date in any of the W3C 
 The content of the &lt;change> element may be given in any form considered appropriate. Proper
 mes may optionally be tagged using the &lt;name> element, but this is not currently mandatory.
 
-&lt;change> elements should be supplied in reverse date order, i.e. most recent first.
+`<change>` elements should be supplied in reverse date order, i.e. most recent first.
+
+
