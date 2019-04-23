@@ -21,3 +21,5 @@ Tuesday
 Wednesday
 * Morning session 1: Concluding session  (1h)
 * Morning session 2: joint final session (2 hours)
+
+### Text candidates for the TS
