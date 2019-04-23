@@ -15,11 +15,12 @@ Monday
 Tuesday
 * Morning session 1: Creating OCR with OCR4all (Christian)
 * Morning session 2: OCR transformation to level0 (Christian and Lou)
-* Afternoon session 1: Tranformation Gutenberg to level0 (Lou)
-* Afternoon session 2: level1, publishing at GitHub, additional enrichment (talk from WG2?)
+* Afternoon session 1: Transformation Gutenberg to level0 (Lou)
+* Afternoon session 2: Level1, publishing at GitHub, additional enrichment (talk from WG2?)
 
 Wednesday
 * Morning session 1: Concluding session  (1h)
-* Morning session 2: joint final session (2 hours)
+* Morning session 2: Joint final session (2 hours)
 
 ### Text candidates for the TS
+t.b.a.
