@@ -2,7 +2,7 @@
 
 Topic: Corpus design and text contribution for ELTeC
 
-The aim of the Training School is to enable the participants to go from a novel in the form of a scanned book to a TEI-encoded full-text version of the novel. The goal of this TS is to contribute TEI encoded texts to ELTeC on GitHub. The workshop will be teached in different hands on sessions by Martina, Carolin, Christian and Lou. On Monday, we teach how to use Oxygen for encoding texts in TEI XML. We will introduce sampling and balancing criteria as well as metadata requirements for ELTeC. On Tuesday, we work on two different transformation scenarios for creating texts (via OCR4all and project Gutenberg). With the closing sessions on Wednesday, we would like to present the outcomes of our Workshops and discuss them with the participants of the other parallel workshops. 
+The aim of the Training School is to enable the participants to go from a novel in the form of a scanned book to a TEI-encoded full-text version. The goal is to contribute TEI encoded texts to ELTeC on GitHub. The workshop will consist of different hands on sessions by Martina, Carolin, Christian and Lou. On Monday, we teach how to use Oxygen for encoding texts in TEI XML. We will introduce sampling and balancing criteria as well as metadata requirements for ELTeC. On Tuesday, we work on two different transformation scenarios for creating texts (via OCR4all and project Gutenberg). We will continue with an introduction of the encoding level and encode the data. With the closing sessions on Wednesday, we would like to present the outcomes of our Workshops and discuss them with the participants of the other parallel workshops. 
 The target audience are researchers interested in contributing texts to the ELTeC.  
 
 ## Schedule
