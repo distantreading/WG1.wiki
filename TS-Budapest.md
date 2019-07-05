@@ -27,19 +27,27 @@ contributing texts to the ELTeC. Some previous experience of computer
 use is needed, but no knowledge of TEI XML is assumed.
 
 ## Schedule
-
-Monday
-* Early afternoon: Joint opening session (30 minutes)
-* Afternoon session 1: Introduction to Oxygen and XML (Martina)
-* Afternoon session 2: Metadata (Carolin)
-
-Tuesday
-* Morning session 1: Creating OCR with OCR4all (Christian)
-* Morning session 2: OCR transformation to level0 (Christian and Lou)
-* Afternoon session 1: Transformation Gutenberg to level0 (Lou)
-* Afternoon session 2: Level1, publishing at GitHub, additional enrichment (talk from WG2?) [who?]
-
-Wednesday
-* Morning session 1: Concluding session  (1h)
-* Morning session 2: Joint final session (2 hours)
-
+Monday Afternoon
+* [1] Joint opening session (30 minutes) 
+**Learned**: what our Action is about and the tasks of the WGs -->
+* [2] Introduction to Oxygen and XML (Martina) (60 mins)
+**Learned**: basic XML structure (elements, attributes, hierarchy) andh how to use oxygen-->
+* [3] Introduction to COST/ELTeC (Carolin) (30 mins) 
+**Learned**: what ELTeC is about, Design/Goals, first introduction about components (metadata, encoding) team buidling and selection of material which we have preselected in advance, GitHub test for login for GitHub (we should require that every participant creates a GitHub account in advance)
+        
+    
+ Tuesday
+* [4] hands on: building a TEI header, checking for corpus balance  (Carolin/Lou) (45 mins)
+**Learned**: metadata criteria and schema, search in worldcat for metadata, create a teiHeader
+* [5] Introduction to OCR with OCR4all (Christian) (75 mins) 
+**Learned**:  practical and the theoretical background reduced to the minimum, introduce the workflow, then only very briefly explain the individual modules, and the rest of the time we will play around, short discussion advantages and disadvantages of ABBYY and OCR4all (not a presentation of ABBY) generate plain text files of the material
+* LUNCH
+* [6a] hands on: Transformations 1 : from plain text or Word to level0 (Lou/Christian) (60 mins)
+**Learned**:  How to generate TEI XML from plain text, annotate missing annotations (such as chapter)
+* [6b] hands on: Transformations 2 : from  HTML to level0 (Lou) (60 mins) 
+**Learned**: how to generate TEI XML from HTML (Which HTML sources?)
+    
+Wednesday morning</label>   
+* [9] Concluding session (1h) 
+**Learnded**: create presentation of the outputs of the workshop, upload data
+* [10] Joint final session (2 hours)
