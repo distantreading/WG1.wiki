@@ -1,5 +1,7 @@
 ## What's here
 
+[[Challenges-on-text-selection]] Reports on challenges regarding text selection and balancing
+
 [[Workflow]] Step-by-step introduction for contributing texts to ELTeC.
 
 [[Uploading-files-on-GitHub-Step-by-Step]] How to upload texts on GitHub
