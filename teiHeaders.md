@@ -226,7 +226,7 @@ as given by the `<timeSlot>` @key:
 
 Note that we have one extra year in slot T4. 
 
-The codes for `<canonicity>` are high, medium, low; their 
+The codes for `<canonicity>` are high,low, or unspecified; their 
 correspondence with other metadata has yet to be decided.
 
 Here is an French example:
