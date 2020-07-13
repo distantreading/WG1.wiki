@@ -1,4 +1,6 @@
-## What's here
+# What's here
+
+[[E5C-discussion-paper]] ELTeC Corpus Composition Criteria Compliance Calculations : draft for discussion
 
 [[Challenges-on-text-selection]] Reports on challenges regarding text selection and balancing
 
