@@ -28,7 +28,7 @@ All texts must be formally validated against either the ELTeC-0 or the ELTeC-1 s
 *  in the body of the text, div/@type values should be correctly used. In particular:
   -  the body of a text must have at least one &lt;div type="chapter">
   - any further subdivisions of a &lt;div type="chapter"> should not be indicated by &lt;div> elements but by &lt;milestone> elements
-  - any higher-level grouping of &lt;div type="chapter">s (smaller than the <body>) should be indicated by &lt;div type="group">
+  - any higher-level grouping of &lt;div type="chapter">s (smaller than the &lt;body>) should be indicated by &lt;div type="group">
   - prefatory or valedictory sections  supplied by the author should be marked using &lt;div type="liminal"> and placed inside &lt;front> or &lt;back> as appropriate
 *  original (authorial) footnotes should be indicated in the body of the text by &lt;ref> elements only; the text of the footnote should be given as a &lt;note> inside a &lt;div type="notes"> inside the &lt;back>. The values for @xml:id used to link the two must be unique across all ELTeC collections, and should therefore use the text identifier as a prefix.
 
