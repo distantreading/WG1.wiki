@@ -1,10 +1,10 @@
 # ELTeC: corpus composition and extension collections
 
 
-This is a draft working paper initially for the consideration of the Task Force on Corpus Composition Criteria. Its object is to clarify the criteria used to evaluate the composition of  ELTeC language collections criteria, and to propose simple ways of instrumentalizing these criteria. 
+This is a draft working paper for the consideration of WG1, prepared by the Task Force on Corpus Composition Criteria. Its object is to clarify the criteria used to evaluate the composition of  ELTeC language collections criteria, and to propose simple ways of instrumentalizing these criteria. 
 
 The base reference for these criteria is the 
-[WG1 Sampling Proposals document](https://distantreading.github.io/sampling_proposal.html) (https://distantreading.github.io/sampling_proposal.html) which was agreed by WG1 in 2018. The criteria defined there are not substantially modified by the proposals of this document, although some of them are made more explicit.
+[WG1 Sampling Proposals document](https://distantreading.github.io/sampling_proposal.html) (https://distantreading.github.io/sampling_proposal.html) which was agreed by WG1 in 2018. The criteria defined there are not substantially modified by the proposals of this document, but some of them are made more explicit.
 
 ## A brief reminder of the eligibility criteria
 
@@ -20,18 +20,17 @@ Novels not meeting these criteria should not be included in the main ELTeC langu
 ## A note on text encoding
 
 All texts must be formally validated against either the ELTeC-0 or the ELTeC-1 schema. In addition, texts should respect a few other validation criteria which are not currently checked by the XML schema:
-- the text must have at least 10,000 words
-- a VIAF code should be supplied for the author
-- the source description should indicate a digital source if the text is derived from one as well as a print source, preferably that of the first edition
-- a URI should be provided for an online version of a source if this is known: this should be given as a &lt;ref> element
-- a URI may also be provided for any standard catalogue entry for the work: this should be given as an &lt;idno> element
-- in the body of the text, div/@type values should be correctly used. In particular,
-- the body of a text must have at least one &lt;div type="chapter">
-- any further subdivisions of a &lt;div type="chapter"> should not be indicated by &lt;div> elements but by &lt;milestone> elements
-- any higher-level grouping of &lt;div type="chapter">s (smaller than the <body>) should be indicated by &lt;div type="group">
-- prefatory or valedictory sections  supplied by the author should be marked using &lt;div type="liminal"> and placed inside &lt;front> or &lt;back> as appropriate
-- original (authorial) footnotes should be indicated in the body of the text by &lt;ref> elements only; the text of the footnote should be given as a &lt;note> inside a &lt;div type="notes"> inside the &lt;back>. The values for @xml:id used to link the two must be unique across all ELTeC collections, and should therefore use the text identifier as a prefix.
-- hic desunt (probably) multa
+*  the text must have at least 10,000 words
+* a VIAF code should be supplied for the author
+* the source description should indicate a digital source if the text is derived from one as well as a print source, preferably that of the first edition
+* a URI should be provided for an online version of a source if this is known: this should be given as a &lt;ref> element
+* a URI may also be provided for any standard catalogue entry for the work: this should be given as an &lt;idno> element
+*  in the body of the text, div/@type values should be correctly used. In particular:
+ -  the body of a text must have at least one &lt;div type="chapter">
+ - any further subdivisions of a &lt;div type="chapter"> should not be indicated by &lt;div> elements but by &lt;milestone> elements
+ - any higher-level grouping of &lt;div type="chapter">s (smaller than the <body>) should be indicated by &lt;div type="group">
+ - prefatory or valedictory sections  supplied by the author should be marked using &lt;div type="liminal"> and placed inside &lt;front> or &lt;back> as appropriate
+*  original (authorial) footnotes should be indicated in the body of the text by &lt;ref> elements only; the text of the footnote should be given as a &lt;note> inside a &lt;div type="notes"> inside the &lt;back>. The values for @xml:id used to link the two must be unique across all ELTeC collections, and should therefore use the text identifier as a prefix.
 
 Again, novels not meeting these criteria should not be included in the main ELTeC language repository. They may however be stored in an ELTeC extension repository, if so desired.
 
@@ -46,16 +45,16 @@ Note that the following corpus composition criteria distinguish between a minimu
 1. *Level* Texts may be provided in either encoding level 0 or encoding level1, or in both. However, a given novel can be included only once. Since level 0 is a subset of level 1, when both levels are available only the level 1 version of a text will be included.
 1. *Collection size* The total number of novels  should be 100. Because this collection size allows for some sampling to happen, it is a rather important criterion.
 1. Author gender. The proportion of novels written by female authors should be at least 10%. Ideally, this would be a somewhat higher percentage, around 30% or even up to 50%. However, more is not necessarily better in this category because it will impact comparability between collections.
-1. *Reprint count* The proportion of novels with low reprint count, which is our measure for canonicity, should be at least 30%. Ideally, it would be 40-60%. It should not be more than 70%, because otherwise there will not be enough space for novels with high reprint count.[?LB]
+1. *Reprint count* The proportion of novels with low reprint count, which is our measure for canonicity, should be at least 30%. Ideally, it would be 40-60%. It should not be more than 70%, because otherwise there will not be enough space for novels with high reprint count.
 1. *Time slot* The number of novels in each of the time slots should be as similar as possible, with at least 20% of the novels in each time slot. Ideally, the value would be close to 25% of novels in each of the four time slots.
 1. *Size category* The proportion of short novels should be at least 20%, and the proportion of long novels should be at least 20% as well. Short novels are 10-50k words in length. Long novels are more than 100k words in length. Ideally, each length category would be represented with around 30-40% of the novels.
 1. *Novels per author* The number of authors represented with exactly 3 novels should be between 9 and 11. No authors should be represented with more than 3 novels. The remaining (67 to 73) novels should each have been written by a different author to maximize variety. If it helps with attaining other corpus composition criteria, a small number of authors can also be represented with 2 novels.  
 
 ## Compliance with the corpus composition criteria
 
-The overall level of compliance with the corpus composition criteria can be determined manually using the E5C (ELTeC Corpus Composition Criteria Compliance Calculator), an online tool which is available [here]. A score below 50 indicates  serious issues which should be addressed before the collection can be published on Zenodo ; a score close to 100 indicates that all corpus composition criteria are fully or almost fully met. 
+The overall level of compliance with the corpus composition criteria can be determined manually using the E5C (ELTeC Corpus Composition Criteria Compliance Calculator), an online tool which is available [here](https://docs.google.com/spreadsheets/d/1v6nnwkLfbMjBTnjCyVu7peSwlRwKDrJe31PDbX4nZIQ). A score below 50 indicates  serious issues which should be addressed before the collection can be published on Zenodo ; a score close to 100 indicates that all corpus composition criteria are fully or almost fully met. 
 
-The ELTeC summary page at [here] also gives an indication of the E5C score for each language collection, as well as highlighting areas for improvement. 
+The  [ELTeC summary page](https://distantreading.github.io/ELTeC/index.html) now gives an indication of the E5C score for each language collection, as well as highlighting areas for improvement. An E5C score higher than 75% is highlighted in green. Individual factors of that score which are below recommended values are highlighted in red. Hovering over a value will trigger a popup indicating the score derived from that value.
 
 In some cases, the corpus composition criteria can be fully met. In this case, a language's extension collection is used in two scenarios: (a) for any eligible novels that have been identified and encoded in the corpus building process, but cannot be included in the default collection because they would skew the balance achieved in terms of corpus composition; (b) for additional novels exceeding the temporal scope of ELTeC, for example for novels published in the period 1800-1839. 
 
