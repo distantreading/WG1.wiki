@@ -30,6 +30,7 @@ All texts must be formally validated against either the ELTeC-0 or the ELTeC-1 s
   - any further subdivisions of a &lt;div type="chapter"> should not be indicated by &lt;div> elements but by &lt;milestone> elements
   - any higher-level grouping of &lt;div type="chapter">s (smaller than the &lt;body>) should be indicated by &lt;div type="group">
   - prefatory or valedictory sections  supplied by the author should be marked using &lt;div type="liminal"> and placed inside &lt;front> or &lt;back> as appropriate
+  - if the title page is transcribed, it should appear as a &lt;div type="titlepage"> inside the &lt;front>. For multi-volume works, however, the titlepage of the second and subsequent volumes may appear inside a &lt;div type="group">
 *  original (authorial) footnotes should be indicated in the body of the text by &lt;ref> elements only; the text of the footnote should be given as a &lt;note> inside a &lt;div type="notes"> inside the &lt;back>. The values for @xml:id used to link the two must be unique across all ELTeC collections, and should therefore use the text identifier as a prefix.
 
 Again, novels not meeting these criteria should not be included in the main ELTeC language repository. They may however be stored in an ELTeC extension repository, if so desired.
