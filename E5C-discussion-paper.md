@@ -1,7 +1,6 @@
 # ELTeC: corpus composition and extension collections
 
-
-This is a draft working paper for the consideration of WG1, prepared by the Task Force on Corpus Composition Criteria. Its object is to clarify the criteria used to evaluate the composition of  ELTeC language collections criteria, and to propose simple ways of instrumentalizing these criteria. 
+This working paper was prepared by the Task Force on Corpus Composition Criteria and was approved by the Working Group in August 2020.  Its object is to clarify the criteria used to evaluate the composition of  ELTeC language collections criteria, and to propose simple ways of instrumentalizing these criteria. 
 
 The base reference for these criteria is the 
 [WG1 Sampling Proposals document](https://distantreading.github.io/sampling_proposal.html) (https://distantreading.github.io/sampling_proposal.html) which was agreed by WG1 in 2018. The criteria defined there are not substantially modified by the proposals of this document, but some of them are made more explicit.
@@ -57,11 +56,15 @@ The overall level of compliance with the corpus composition criteria can be dete
 
 The  [ELTeC summary page](https://distantreading.github.io/ELTeC/index.html) now gives an indication of the E5C score for each language collection, as well as highlighting areas for improvement. An E5C score higher than 75% is highlighted in green. Individual factors of that score which are below recommended values are highlighted in red. Hovering over a value will trigger a popup indicating the score derived from that value.
 
-In some cases, the corpus composition criteria can be fully met. In this case, a language's extension collection is used in two scenarios: (a) for any eligible novels that have been identified and encoded in the corpus building process, but cannot be included in the default collection because they would skew the balance achieved in terms of corpus composition; (b) for additional novels exceeding the temporal scope of ELTeC, for example for novels published in the period 1800-1839. 
+It is recognised that for some languages, it is difficult or impossible to meet all of the corpus composition criteria. In particular, while meeting the requirement for the number of texts in a collection is usually straightforward, doing so while maintaining an appropriate distribution across the various "balance" criteria may not be so easy. 
 
-However, in other cases there may well  be good reasons why a given language collection has not satisfied all of the corpus composition criteria, resulting in a E5C score significantly below 100.  We identify here four main scenarios and suggest an appropriate strategy for each.  
+An extension collection can be used to address two common situations: (a) many eligible novels have been identified and encoded in the corpus building process, but cannot all be included because they would skew the balance achieved in terms of corpus composition; (b) additional novels exceeding the temporal scope of ELTeC, for example novels published in the period 1800-1839, are required. 
+
+ We identify here four main scenarios and suggest an appropriate strategy for each.  
  1. Although the collection contains  between 95 and 100 novels, it does not respect one or more of the  composition criteria,  resulting in an E5C score of less than 100. In this case, the E5C score should be maximized by strategically moving between 15 and 20 novels to the extension collection. The resulting reduced collection can be published as a regular ELTeC collection, with clear indication of collection size and E5C score, and a reference to the extension collection.
-1. There are more than 50 but less than 100 novels. However, if the corpus composition criteria are applied proportionally, they can be met fully or almost fully. The resulting E5C score will still be  less than 100 (typically around 80-90), primarily due to the smaller number of novels. Such a collection can be published as a regular ELTeC collection, with clear indication of collection size and E5C score.
+1. There are more than 50 but less than 100 novels. However, if the corpus composition criteria are applied proportionally, they can be met fully or almost fully. The resulting E5C score will still be  less than 100 (typically around 80-90), because of the smaller number of novels, but such a collection can be published as a regular ELTeC collection, with clear indication of collection size and E5C score.
 1. There are more than 50 but less than 100 novels. In addition, there is a significant departure from one or several corpus composition criteria. As a result, the E5C score is  below 80 (typically between 60 and 80). This collection needs further work before it can be published as a regular ELTeC collection. If further work indicates that it is simply impossible to meet the composition criteria, for example because no texts can be found for some category, this should be clearly documented in the collection README. However, it can of course remain on Github.
-1. There are less than 50 novels . Irrespective of the composition criteria,  this collection has not reached the size required for publication as a regular ELTeC collection. However, it can of course remain on Github.
+1. There are less than 50 novels. Irrespective of the composition criteria,  this collection has not yet reached the size required for publication as a regular ELTeC collection. However, it can of course remain on Github.
+
+
 
