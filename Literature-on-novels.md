@@ -38,3 +38,5 @@ Fulltext here: http://publikationen.ub.uni-frankfurt.de/frontdoor/index/index/do
 2009. The authoritative encyclopaedic reference guide.
 
 * Lisa Rodensky (ed). The Oxford Handbook of the Victorian novel.  2013 . Collection of 35 very varied essays on a full range of criticalreactions and topics.
+
+* Ted Underwood: Distant Horizons. 2019
